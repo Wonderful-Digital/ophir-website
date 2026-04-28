@@ -1,0 +1,18 @@
+{% extends "layouts/default.twig" %}
+{% block content %}
+     <div class="custom-page">
+          {% include "components/standard_hero.twig" %}
+          {% include "components/fund_stats.twig" %}
+          {% include "components/video.twig" %}
+          {% include "components/inside_page_header.twig" %}
+          {% include "components/overview.twig" %}
+          {% include "components/zing_chart.twig" %}
+         {% include "components/table.twig" with {theme: 'beige'}  %}
+          {% include "components/testimonial.twig" %}
+         {% include "components/disclaimer.twig" %}
+         {% include "components/table.twig" with {theme: 'white'} %}
+          {% include "components/download.twig" %}
+          {% include "components/faq.twig" %}
+          {% include "components/subscribe_cta.twig" %}
+     </div>
+{% endblock %}

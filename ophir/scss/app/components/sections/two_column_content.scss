@@ -1,0 +1,44 @@
+.two-column-content {
+    &_heading {
+        span {
+            display: inline-block;
+        }
+    }
+    ul,
+    ol {
+        padding: 10px 0 0 8px;
+
+        &,
+        li {
+            list-style: none;
+        }
+
+        li {
+            display: flex;
+
+            + li {
+                margin-top: 10px;
+            }
+
+            &::before {
+                flex: none;
+                margin: 3px 0;
+                content: '';
+                width: 16px;
+                height: 16px;
+                margin-right: 28px;
+                background-image: url('../images/icon/check-bold.svg');
+                background-size: 16px 16px;
+                background-repeat: no-repeat;
+                background-position: center;
+                transform: translate(0px, 3px);
+            }
+        }
+    }
+
+    @include media-breakpoint-up(lg) {
+        &_heading {
+            width: px(350);
+        }
+    }
+}

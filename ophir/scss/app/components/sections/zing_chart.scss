@@ -1,0 +1,21 @@
+.zing-chart {
+    // &_heading {
+    //     span {
+    //         display: inline-block;
+    //         transform: translateY(110%);
+    //     }
+    // }
+    &_embed {
+        background-color: $color-primary-grey3;
+    }
+
+    @include media-breakpoint-up(lg) {
+        &_embed {
+            //height: 680px;
+        }
+    }
+}
+.visualizer-front {
+    margin-left: auto;
+    margin-right: auto;
+}

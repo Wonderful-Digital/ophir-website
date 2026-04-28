@@ -1,0 +1,35 @@
+.fund-stats {
+  &_unit_price {
+    font-family: $font-family-2;
+    font-size: px(14);
+    font-weight: normal;
+    line-height: px(30);
+    letter-spacing: normal;
+  }
+
+  &_heading {
+    margin-bottom: 10px;
+  }
+
+  + .video.section-dark {
+      padding-top: 0!important;
+  }
+
+  br {
+    content: none;
+  }
+
+  &.section-dark {
+    .yourir-pct-change .yourir-positive,
+    .yourir-change .yourir-positive,
+    .price-positive {
+      color: $color-green !important;
+    }
+  }
+}
+
+.yourir-pct-change .yourir-negative,
+.yourir-change .yourir-negative,
+.price-negative {
+  color: $color-red !important;
+}

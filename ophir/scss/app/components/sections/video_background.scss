@@ -1,0 +1,82 @@
+.video-background {
+    position: relative;
+    background: $color-primary-black;
+
+    &_bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    &_bg,
+    video,
+    iframe {
+        z-index: 1;
+        opacity: .2;
+        pointer-events: none;
+    }
+
+    &_text {
+        z-index: 1;
+        width: 100%;
+    }
+
+    &_content {
+        padding: px(150) 0 px(50);
+    }
+
+    &_col {
+        padding-right: px(20);
+        padding-left: px(20);
+    }
+
+    &_heading,
+    &_author,
+    &_summary {
+        color: $color-gold-25;
+        margin-bottom: px(25);
+    }
+
+    &_summary {
+        color: $color-beige-d20;
+    }
+
+    @include media-breakpoint-up (md) {
+        &_content {
+            height: 100vh !important;
+            padding: px(60) px(20) px(40) px(20);
+        }
+
+        &_author {
+            font-size: px(24);
+        }
+
+        &_col {
+            padding-bottom: px(50);
+            padding-left: px(50);
+        }
+
+        &.reverse {
+            .d-md-flex {
+                flex-direction: row-reverse;
+
+                .video-background_col {
+                    padding-right: px(50);
+                    padding-left: 0;
+                }
+            }
+        }
+    }
+
+    @include media-breakpoint-up (lg) {
+        &_text {
+            min-height: inherit;
+        }
+
+        &_content {
+            padding: px(150) px(150) px(100) px(150);
+        }
+    }
+}

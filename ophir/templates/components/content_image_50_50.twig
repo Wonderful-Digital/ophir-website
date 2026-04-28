@@ -1,0 +1,43 @@
+<section class="section-animation text-image-50-50 section-dark js-scrollParallax">
+    <div class="container text-image-50-50_inner d-flex flex-column flex-lg-row px-20">
+        <div class="text-image-50-50_text align-self-end flex-none">
+            <div class="text-image-50-50_content d-flex flex-column align-self-end gap-25">
+                <h2 class="text-image-50-50_heading heading-xl js-splitText">
+                    {{ single_image.blockquote }}
+                </h2>
+                <h4 class="text-image-50-50_author paragraph-xxl js-splitText">—{{ single_image.author }}</h4>
+                <div class="text-image-50-50_summary summary js-splitText">{{ single_image.summary }}</div>
+                <div class="am-up">
+                    <a href="#" class="button button-secondary outline">
+                        <span>Our Team</span>
+                        <span>Our Team</span>
+                    </a>
+                    {# <a #}
+                            {#config for video link#}
+                            {# role="button" data-modal-toggle="modalVideoPlayDefault" #}
+                            {# href="https://player.vimeo.com/video/546106975?title=0&byline=0&portrait=0&api=1" #}
+                            {#config for video link#}
+                            {# class="button outline button-video"> #}
+                        {# <span>Our Philosophy</span> #}
+                        {# <span>Our Philosophy</span> #}
+                    {# </a> #}
+                    {# <a #}
+                            {#config for video link#}
+                            {# data-modal-toggle="modalVideoPlayDefault" #}
+                            {# data-background-url="http://localhost:3000/assets/images/hero_banner.jpg" #}
+                            {# href="http://localhost:3000/assets/images/demo.mp4" #}
+                            {#config for video link#}
+                            {# class="button outline button-video"> #}
+                        {# <span>Our Philosophy</span> #}
+                        {# <span>Our Philosophy</span> #}
+                    {# </a> #}
+                </div>
+            </div>
+        </div>
+        <div class="text-image-50-50_image flex-none overflow-hidden">
+            <div class="text-image-50-50_image_box h-100 overflow-hidden">
+                <img class="h-100 am-img-scale" src="{{ single_image.image }}" alt=""/>
+            </div>
+        </div>
+    </div>
+</section>

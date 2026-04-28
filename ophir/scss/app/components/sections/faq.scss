@@ -1,0 +1,40 @@
+.accordion {
+    &-group {
+        transition: background-color 250ms ease-in-out;
+        background-color: rgba($color-white, 0.5);
+
+        .icon {
+            transform: rotate(180deg);
+            transition: transform 250ms ease-in-out;
+            flex: none;
+        }
+
+        &.is-opened {
+            background-color: $color-white;
+
+            .icon {
+                transform: rotate(0deg);
+            }
+        }
+    }
+
+    &-menu {
+        cursor: pointer;
+        user-select: none;
+    }
+
+    &-content {
+        height: 0;
+        overflow: hidden;
+    }
+}
+.tab {
+    &-menu {
+        font-family: inherit;
+    }
+    &-pane {
+        display: block !important;
+        height: 0;
+        overflow: hidden;
+    }
+}

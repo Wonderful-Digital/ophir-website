@@ -1,0 +1,161 @@
+body {
+    font-family: $font-family-2;
+    font-size: px(14);
+    font-weight: 400;
+    line-height: px(22);
+    letter-spacing: 0;
+    color: $color-primary-black;
+    overflow-x: hidden;
+
+    @include media-breakpoint-up (lg) {
+        font-size: px(16);
+        font-weight: 400;
+        line-height: px(24);
+        letter-spacing: 0;
+    }
+}
+
+h1, h2, h3, h4, h5, h6,
+.heading-xxl, .heading-xl, .heading-lm, .heading-l, .heading-s, .heading-m, .heading-xs, .heading-xxs {
+    font-family: $font-family;
+
+    br {
+        display: block;
+        content: '';
+        margin-top: px(20) !important;
+    }
+
+    p + p {
+        margin-top: px(20) !important;
+    }
+}
+
+h1 {
+    font-size: px(32);
+    font-weight: 400;
+    line-height: px(36);
+    letter-spacing: -0.02em;
+}
+
+h2 {
+    font-size: px(24);
+    font-weight: 400;
+    line-height: px(28);
+    letter-spacing: -0.02em;
+}
+
+h3 {
+    font-size: px(20);
+    font-weight: 400;
+    line-height: px(24);
+    letter-spacing: -0.02em;
+}
+
+h4 {
+    font-size: px(18);
+    font-weight: 400;
+    line-height: px(24);
+    letter-spacing: -0.02em;
+}
+
+.heading-xxl {
+    font-size: px(44);
+    line-height: px(50); /* 113.636% */
+    letter-spacing: -0.01em;
+
+    @include media-breakpoint-up (lg) {
+        font-size: px(56);
+        line-height: px(64); /* 114.286% */
+        letter-spacing: -0.01em;
+    }
+}
+
+.heading-xl {
+    font-size: px(32);
+    line-height: px(40); /* 125% */
+    letter-spacing: -0.01em;
+
+    @include media-breakpoint-up (lg) {
+        font-size: px(44);
+        line-height: px(50); /* 113.636% */
+        letter-spacing: -0.01em;
+    }
+}
+
+.heading-lm {
+    font-size: px(32);
+    font-weight: 400;
+    line-height: px(40); /* 125% */
+    letter-spacing: -0.01em;
+
+    @include media-breakpoint-up (lg) {
+        font-size: px(40);
+        font-weight: 400;
+        line-height: px(48); /* 120% */
+    }
+}
+
+.heading-l {
+    font-size: px(24);
+    line-height: px(30); /* 125% */
+    letter-spacing: -0.01em;
+
+    @include media-breakpoint-up (lg) {
+        font-size: px(32);
+        line-height: px(40); /* 125% */
+        letter-spacing: -0.01em;
+    }
+}
+
+.heading-s {
+    font-size: px(24);
+    line-height: px(30); /* 125% */
+    letter-spacing: -0.01em;
+}
+
+.heading-m {
+    font-size: px(20);
+    line-height: px(20); /* 100% */
+    letter-spacing: -0.01em;
+}
+
+.heading-xs {
+    font-size: px(16);
+    line-height: normal;
+    letter-spacing: -0.01em;
+}
+
+.heading-xxs {
+    font-size: px(14);
+    font-weight: 500;
+    line-height: px(20); /* 142.857% */
+}
+
+.paragraph-xl {
+    font-size: px(24);
+    line-height: px(30); /* 125% */
+    letter-spacing: -0.01em;
+}
+
+.paragraph-l {
+    font-size: px(20);
+    line-height: px(28); /* 140% */
+}
+
+.paragraph-m {
+    font-size: px(14);
+    line-height: px(24);
+}
+
+.paragraph-s {
+    font-size: px(14);
+    font-weight: 400;
+    line-height: px(20); /* 142.857% */
+    color: $color-black-l50;
+}
+
+.paragraph-xs {
+    font-size: px(12);
+    font-weight: 400;
+    line-height: px(18); /* 150% */
+}

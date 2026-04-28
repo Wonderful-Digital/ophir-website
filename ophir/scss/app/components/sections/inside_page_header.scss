@@ -1,0 +1,52 @@
+.inside-page-header {
+    top: px(60);
+
+    a:not(:hover) {
+        text-decoration: none;
+    }
+
+    &:not(.section-dark) .inside-page-header_nav {
+        color: inherit !important;
+    }
+
+    &.section-light .inside-page-header_inner {
+        background-color: $color-white;
+    }
+
+    &.section-dark .inside-page-header_inner {
+        background-color: $color-primary-black;
+    }
+
+    //&::after {
+    //    content: '';
+    //    position: sticky;
+    //    inset: -50% 0 auto;
+    //    background-color: $color-primary-black;
+    //    height: 100%;
+    //}
+    //
+    //&_inner {
+    //    position: relative;
+    //    z-index: 1;
+    //}
+    //
+    //&.section-light:after {
+    //    background-color: $color-white;
+    //}
+
+    @include media-breakpoint-up(lg) {
+        top: px(98);
+    }
+
+    &_heading,
+    &_nav {
+        a,
+        span {
+            display: inline-block;
+        }
+    }
+
+    &_heading {
+        line-height: 130%;
+    }
+}

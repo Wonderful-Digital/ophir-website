@@ -1,0 +1,49 @@
+<section id="{{ right_images_section_id }}" section-title="Right Images"
+         class="section-side-nav d-md-flex align-items-center overflow-md-hidden right-images section-animation scroll-horizontal section-{{ right_images.theme | default('beige') }} js-scrollParallax">
+        <div class="scroll-horizontal-inner to-right right-images_inner" style="">
+            <div class="scroll-horizontal-data d-md-flex overflow-lg-auto ps-20 ps-lg-150">
+                <div class="flex-none right-images_text d-flex flex-column gap-25 align-self-end pb-50 pe-md-100">
+                    <h2 class="right-images_heading heading-xl js-splitText">
+                        {{ right_images.heading }}
+                    </h2>
+                    <div class="right-images_summary summary js-splitText">{{ right_images.summary }}</div>
+                {% if right_images.link | default(false) %}
+                    <div class="am-up">
+                        <a
+                           {#config for video link#}
+                           role="button" data-modal-toggle="modalVideoPlayDefault"
+                           href="https://player.vimeo.com/video/546106975?title=0&byline=0&portrait=0&api=1"
+                           {#config for video link#}
+                           class="button outline button-video">
+                            <span>Our Philosophy</span>
+                            <span>Our Philosophy</span>
+                        </a>
+                        <a
+                           {#config for video link#}
+                            data-modal-toggle="modalVideoPlayDefault"
+                           data-background-url="http://localhost:3000/assets/images/hero_banner.jpg"
+                            href="http://localhost:3000/assets/images/demo.mp4"
+                           {#config for video link#}
+                           class="button outline button-video">
+                            <span>Our Philosophy</span>
+                            <span>Our Philosophy</span>
+                        </a>
+                    </div>
+                {% endif %}
+                </div>
+                <div class="splide flex-1"
+                    data-splide='{"gap":"0px", "perPage": 1, "arrows": false, "autoWidth": true, "type": "slide", "omitEnd": true, "focus": 0, "mediaQuery": "min", "breakpoints": { "769": { "destroy": true }}}'>
+                    <div class="splide__track d-md-flex">
+                        <ul class="splide__list d-md-flex">
+                            {% for card in right_images.cards %}
+                                <li class="splide__slide position-relative overflow-hidden">
+                                    {% include "../components/_card.twig" with {card: card, theme: right_images.theme_card | default('dark')} %}
+                                    <div class="card-bg position-absolute top-0 start-0 z-3 w-100 h-100 section-{{ right_images.theme | default('beige') }}"></div>
+                                </li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>

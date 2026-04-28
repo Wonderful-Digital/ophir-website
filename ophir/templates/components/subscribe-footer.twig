@@ -1,0 +1,22 @@
+<section class="section-dark subscribe-footer d-md-flex flex-md-column justify-content-md-end">
+    <div class="subscribe-cta section-{{ subscribe_cta.theme }}">
+        <div class="container subscribe-cta_inner gap-25 d-flex flex-column px-20 py-50 px-lg-150 py-lg-100">
+        <h2 class="subscribe-cta_heading heading-xl mt-15 js-splitText">{{ subscribe_cta.heading }}</h2>
+        <div class="subscribe-cta_summary summary d-flex flex-wrap gap-10">
+            <span>
+                Monthly Letter to Investors <span>•</span>
+                Investment ideas <span>•</span>
+                <a href="tel:+61 (0) 2 8006 5476">+61 (0) 2 8006 5476</a> <span>•</span>
+                <a href="mailto:george.chirakis@ophiram.com">george.chirakis@ophiram.com</a>
+            </span>
+        </div>
+        <div class="pb-15">
+            <button class="button am-up {{ subscribe_cta.theme != 'dark' ? '' : 'button-secondary' }}">
+                <span>{{ subscribe_cta.button.text }}</span>
+                <span>{{ subscribe_cta.button.text }}</span>
+            </button>
+        </div>
+        </div>
+    </div>
+    {% include "../includes/footer.twig" %}
+</section>

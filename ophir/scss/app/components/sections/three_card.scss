@@ -1,0 +1,17 @@
+.three-card {
+    &_heading {
+        span {
+            display: inline-block;
+        }
+    }
+    .card {
+        width: 100%;
+        height: px(550);
+    }
+
+    @include media-breakpoint-up(lg) {
+        .card {
+            flex: 1 1 0%;
+        }
+    }
+}

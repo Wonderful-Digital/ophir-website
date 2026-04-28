@@ -1,0 +1,15 @@
+<section class="three-card section-beige">
+    <div class="container three-card_inner px-20 py-50 px-lg-150 py-lg-100">
+            <h2 class="three-card_heading heading-xl mb-50">
+                <span>{{ three_card.heading }}</span>
+            </h2>
+        <div class="three-card_list d-flex flex-column flex-lg-row gap-20">
+            {% for card in three_card.cards %}
+                <div class="position-relative flex-1 overflow-hidden">
+                    {% include "../components/_card.twig" with {card: card} %}
+                    <div class="card-bg position-absolute top-0 start-0 z-3 w-100 h-100 section-beige"></div>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>

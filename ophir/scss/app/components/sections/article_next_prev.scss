@@ -1,0 +1,55 @@
+.article-next-prev {
+    margin-top: px(50);
+    padding: 0 px(20);
+
+    &_inner {
+        gap: px(20);
+        padding: px(50) 0;
+        border-top: 1px solid $color-primary-grey3;
+    }
+
+    &_title {
+        font-size: px(24);
+        line-height: px(30); /* 125% */
+        letter-spacing: -0.01em;
+        margin-bottom: px(25);
+    }
+
+    &_name {
+        display: inline-block;
+        font-family: $font-family;
+        font-size: px(24);
+        line-height: px(32); /* 133.333% */
+        letter-spacing: -0.01em;
+        margin-top: px(5);
+    }
+
+    &_time {
+        font-size: px(14);
+        font-weight: 500;
+        line-height: px(20); /* 142.857% */
+    }
+
+    @include media-breakpoint-up(lg) {
+        padding: 0 px(300) 0 px(450);
+
+        &_inner {
+            gap: px(50);
+        }
+
+        &_title {
+            font-size: px(24);
+            line-height: px(30); /* 125% */
+            letter-spacing: -0.01em;
+            margin-bottom: px(25);
+        }
+
+        &_name {
+            font-family: $font-family;
+            font-size: px(24);
+            line-height: px(32); /* 133.333% */
+            letter-spacing: -0.01em;
+            margin-top: px(5);
+        }
+    }
+}

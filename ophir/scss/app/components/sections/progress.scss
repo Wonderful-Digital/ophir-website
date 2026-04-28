@@ -1,0 +1,26 @@
+.progress {
+    &_heading {
+        span {
+            display: inline-block;
+        }
+    }
+    &_step {
+        + .progress_step {
+            margin-top: px(20);
+        }
+    }
+
+    @include media-breakpoint-up(lg) {
+        &_sticky {
+            width: px(490);
+            top: px(100);
+            padding-top: px(34);
+        }
+
+        &_step {
+            + .progress_step {
+                margin-top: px(50);
+            }
+        }
+    }
+}

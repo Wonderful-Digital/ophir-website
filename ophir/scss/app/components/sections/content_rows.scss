@@ -1,0 +1,25 @@
+.content-rows {
+    //&_heading {
+    //    span {
+    //        display: inline-block;
+    //        transform: translateY(110%);
+    //    }
+    //}
+    &_summary {
+        margin-bottom: -px(25);
+        p {
+            margin-bottom: px(25);
+        }
+    }
+
+    @include media-breakpoint-up(lg) {
+        &_subheading {
+            flex: none;
+            width: px(520);
+        }
+    }
+    //.button {
+    //    width: max-content;
+    //    margin-left: 50%;
+    //}
+}

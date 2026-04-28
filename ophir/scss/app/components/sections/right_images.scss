@@ -1,0 +1,140 @@
+.right-images {
+    height: 100%;
+
+    .scroll-horizontal-inner {
+        padding-top: px(150);
+        padding-bottom: px(50);
+    }
+
+    &.section-grey {
+        .card {
+            border: 1px solid $color-primary-grey3;
+        }
+    }
+
+    .splide__arrows .splide__arrow {
+        color: $color-primary-black;
+        position: static;
+        inset: auto;
+        transform: none;
+
+        &:disabled {
+            pointer-events: none;
+            color: rgba($color-primary-black, 0.2);
+        }
+
+        svg {
+            width: px(24);
+            height: px(24);
+        }
+    }
+
+    @include media-breakpoint-down(md) {
+        .splide {
+            //margin-right: -20px;
+        }
+        .splide__list {
+            will-change: transform;
+        }
+        .splide__track > .splide__list > .splide__slide {
+            display: flex;
+            transform: translate3d(0px, 0, 0);
+            -webkit-transform: translate3d(0px, 0, 0);
+            -moz-transform: translate3d(0px, 0, 0);
+            -ms-transform: translate3d(0px, 0, 0);
+            -o-transform: translate3d(0px, 0, 0);
+            will-change: inherit;
+        }
+
+        .splide__slide {
+            .card {
+                overflow: hidden;
+                margin-right: px(41);
+
+                &_light {
+                    margin-right: px(50);
+                }
+            }
+
+            &:last-child .card {
+                margin-right: px(20);
+            }
+        }
+    }
+
+    @include media-breakpoint-up(lg) {
+        .scroll-horizontal-inner {
+            padding-right: px(150);
+        }
+    }
+
+    @include media-breakpoint-up(md) {
+        height: 100vh;
+
+        .scroll-horizontal-inner {
+            padding-top: px(150);
+            padding-bottom: px(100);;
+            padding-right: px(20);
+        }
+
+        &_text {
+            width: px(620);
+        }
+
+        .splide__slide {
+            .card {
+                overflow: hidden;
+                width: px(500);
+                border: 1px solid $color-gold-25;
+            }
+
+            + .splide__slide .card {
+                margin-left: px(41);
+
+                &_light {
+                    margin-left: px(50);
+                }
+            }
+        }
+    }
+
+    //@media (min-width: 1024px) {
+    //    .scroll-horizontal-inner {
+    //        .splide {
+    //            margin-left: 110px;
+    //            transform: translate(-110px, 0);
+    //        }
+    //    }
+    //
+    //    &.section-grey {
+    //        .splide {
+    //            margin-left: 100px;
+    //            transform: translate(-100px, 0);
+    //        }
+    //    }
+    //}
+
+    //@media (min-width: 1200px) {
+    //    .scroll-horizontal-inner {
+    //        .splide {
+    //            margin-left: 200px;
+    //            transform: translate(-200px, 0);
+    //        }
+    //    }
+    //
+    //    &.section-grey {
+    //        .splide {
+    //            transform: translate(-200px, 0);
+    //        }
+    //    }
+    //}
+
+    @media (min-width: 1441px) {
+        padding-left: calc((100% - 1440px) / 2);
+        padding-right: 0;
+
+        .scroll-horizontal-inner {
+            padding-right:  calc(((100vw - 1440px) / 2) + #{px(150)});
+        }
+    }
+}

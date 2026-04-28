@@ -1,0 +1,20 @@
+<section class="section-animation single-image section-dark js-scrollParallax">
+    <div class="container single-image_inner d-lg-flex px-20 pt-150 pb-50 px-lg-150 pb-lg-100">
+        <div class="single-image_left me-lg-50 mb-50 mb-lg-0 overflow-hidden">
+            <img class="w-100 h-100 am-img-scale" src="{{ single_image.image }}" alt=""/>
+        </div>
+        <div class="single-image_right d-flex flex-column align-self-end gap-25 pb-lg-50 ps-lg-50">
+            <h2 class="single-image_heading heading-xl js-splitText">
+                {{ single_image.blockquote }}
+            </h2>
+            <h4 class="single-image_author paragraph-xxl js-splitText">—{{ single_image.author }}</h4>
+            <div class="single-image_summary summary js-splitText">{{ single_image.summary }}</div>
+            <div class="am-up">
+                <a href="#" class="button button-secondary outline">
+                    <span>Our Team</span>
+                    <span>Our Team</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>

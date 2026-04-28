@@ -1,0 +1,123 @@
+.text-image-50-50 {
+  &_inner {
+    padding-top: px(150) !important;
+    padding-bottom: px(50) !important;
+  }
+
+  &_image_box {
+    margin-bottom: px(50);
+  }
+
+  img {
+    width: auto;
+    max-height: px(500);
+    object-fit: contain;
+    object-position: center;
+  }
+
+  &_text {
+    order: 99;
+  }
+
+  &_text,
+  &_image {
+    flex: none;
+    width: 100%;
+  }
+
+  &.section-beige,
+  &.section-light {
+    .text-image-50-50_heading {
+      color: $color-blue;
+    }
+
+    .button.outline {
+      border: 1px solid $color-primary-black;
+      background-color: rgba(0, 0, 0, 0);
+      color: $color-primary-black;
+    }
+  }
+
+  @include media-breakpoint-up (md) {
+    display: flex;
+    align-items: center;
+
+    &_image_box {
+      margin-bottom: 0;
+    }
+
+    img {
+      width: 100%;
+      max-height: inherit;
+      object-fit: cover;
+    }
+
+    &_inner {
+      display: flex;
+      padding: 0 !important;
+      height: 100%;
+      -webkit-box-orient: horizontal !important;
+      -webkit-box-direction: normal !important;
+      -ms-flex-direction: row !important;
+      flex-direction: row !important;
+    }
+
+    &_text,
+    &_image {
+      width: 50%;
+    }
+
+    &_text {
+      order: -1;
+      padding: 0 px(25) px(50);
+    }
+
+    &_content {
+      padding-right: 0;
+      padding-bottom: px(25);
+    }
+
+    &.reverse {
+      .text-image-50-50_text {
+        order: 99;
+
+        .text-image-50-50_content {
+          padding-right: 0;
+          padding-left: px(50);
+        }
+      }
+    }
+  }
+
+  @include media-breakpoint-up (lg) {
+    height: 100vh;
+
+    &_text {
+      padding: px(100) px(150);
+    }
+
+    &_image {
+      position: relative;
+      overflow: visible !important;
+
+      .text-image-50-50_image_box {
+        position: absolute;
+        top: 0;
+        width: 50vw;
+        max-width: 50vw;
+        overflow: hidden;
+      }
+    }
+
+    &.reverse {
+      .text-image-50-50_image .text-image-50-50_image_box {
+        right: 0;
+      }
+    }
+
+    &_content {
+      padding-right: px(50);
+      padding-bottom: px(50);
+    }
+  }
+}

@@ -1,0 +1,331 @@
+{
+    "key": "group_64f350012d61d",
+    "title": "Menu Item —  Flyout Form link option",
+    "fields": [
+        {
+            "key": "field_64fde94323a30",
+            "label": "Is no link",
+            "name": "is_no_link",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui": 0,
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_64f35003fdd56",
+            "label": "Using Flyout Form\/Video",
+            "name": "using_flyout_form_video",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_64fde94323a30",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui": 0,
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_66154ac807ffe",
+            "label": "Type",
+            "name": "type",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_64f35003fdd56",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_64fde94323a30",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "flyout_form": "Flyout Form",
+                "video": "Video"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": ""
+        },
+        {
+            "key": "field_66154cc3ca317",
+            "label": "Video Type",
+            "name": "video_type",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_64fde94323a30",
+                        "operator": "!=",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_64f35003fdd56",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_66154ac807ffe",
+                        "operator": "==",
+                        "value": "video"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "video_upload": "Video Upload",
+                "vimeo_url": "Vimeo Url"
+            },
+            "default_value": "vimeo_url",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": ""
+        },
+        {
+            "key": "field_66154cfeca31a",
+            "label": "Vimeo Url",
+            "name": "vimeo_url",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_64fde94323a30",
+                        "operator": "!=",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_64f35003fdd56",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_66154ac807ffe",
+                        "operator": "==",
+                        "value": "video"
+                    },
+                    {
+                        "field": "field_66154cc3ca317",
+                        "operator": "==",
+                        "value": "vimeo_url"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_66154d25ca31c",
+            "label": "Video Preview Image",
+            "name": "video_preview_image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_64fde94323a30",
+                        "operator": "!=",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_64f35003fdd56",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_66154ac807ffe",
+                        "operator": "==",
+                        "value": "video"
+                    },
+                    {
+                        "field": "field_66154cc3ca317",
+                        "operator": "==",
+                        "value": "video_upload"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "url",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_66154d3cca31d",
+            "label": "Video Upload",
+            "name": "video_upload",
+            "aria-label": "",
+            "type": "file",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_64fde94323a30",
+                        "operator": "!=",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_64f35003fdd56",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_66154ac807ffe",
+                        "operator": "==",
+                        "value": "video"
+                    },
+                    {
+                        "field": "field_66154cc3ca317",
+                        "operator": "==",
+                        "value": "video_upload"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "url",
+            "library": "all",
+            "min_size": "",
+            "max_size": "",
+            "mime_types": "mp4"
+        },
+        {
+            "key": "field_64f353495c9e3",
+            "label": "Form ID",
+            "name": "form_id",
+            "aria-label": "",
+            "type": "post_object",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_64f35003fdd56",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_64fde94323a30",
+                        "operator": "!=",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_66154ac807ffe",
+                        "operator": "==",
+                        "value": "flyout_form"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "post_type": [
+                "wpforms"
+            ],
+            "post_status": "",
+            "taxonomy": "",
+            "return_format": "id",
+            "multiple": 0,
+            "allow_null": 0,
+            "bidirectional": 0,
+            "ui": 1,
+            "bidirectional_target": []
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "nav_menu_item",
+                "operator": "==",
+                "value": "all"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1712672145
+}

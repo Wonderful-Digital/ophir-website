@@ -1,0 +1,159 @@
+@mixin icon($map) {
+  @each $keyMap, $valueMap in $map {
+    .icon-#{$keyMap} {
+      width: #{map-get($valueMap, width)};
+      height: #{map-get($valueMap, height)};
+      background-image: url('../images/icon/#{map-get($valueMap, image)}');
+    }
+  }
+}
+
+$icons: (
+        return: (
+                image: 'return.svg',
+                width: px(20),
+                height: px(20)
+        ),
+        linkin: (
+                image: 'in.svg',
+                width: px(18),
+                height: px(16)
+        ),
+        mail: (
+                image: 'mail.svg',
+                width: px(20),
+                height: px(20)
+        ),
+        mail-white: (
+                image: 'mail_white.svg',
+                width: px(20),
+                height: px(20)
+        ),
+        arrow-left: (
+                image: 'arrow-narrow-left.svg',
+                width: px(20),
+                height: px(20)
+        ),
+        arrow-right: (
+                image: 'arrow-narrow-right.svg',
+                width: px(20),
+                height: px(20)
+        ),
+        double-arrow-left: (
+                image: 'db-arrow-left.svg',
+                width: px(20),
+                height: px(20)
+        ),
+        double-arrow-right: (
+                image: 'db-arrow-right.svg',
+                width: px(20),
+                height: px(20)
+        ),
+        building: (
+                image: 'building.svg',
+                width: px(38),
+                height: px(38)
+        ),
+        chart: (
+                image: 'chart.svg',
+                width: px(38),
+                height: px(38)
+        ),
+        check: (
+                image: 'check.svg',
+                width: px(38),
+                height: px(38)
+        ),
+        globe: (
+                image: 'globe.svg',
+                width: px(38),
+                height: px(38)
+        ),
+        light: (
+                image: 'light.svg',
+                width: px(38),
+                height: px(38)
+        ),
+        magnify: (
+                image: 'magnify.svg',
+                width: px(38),
+                height: px(38)
+        ),
+        pie: (
+                image: 'pie.svg',
+                width: px(38),
+                height: px(38),
+        ),
+        scales: (
+                image: 'scales.svg',
+                width: px(38),
+                height: px(38)
+        ),
+        trend-up: (
+                image: 'trend_up.svg',
+                width: px(38),
+                height: px(38)
+        ),
+        trophy: (
+                image: 'trophy.svg',
+                width: px(38),
+                height: px(38)
+        ),
+        zoom: (
+                image: 'zoom.svg',
+                width: px(38),
+                height: px(38)
+        ),
+        arrow-left-long: (
+                image: 'arrow-left.svg',
+                width: px(36),
+                height: px(12)
+        ),
+        arrow-right-long: (
+                image: 'arrow-right.svg',
+                width: px(36),
+                height: px(12)
+        ),
+        play: (
+                image: 'play.svg',
+                width: px(92),
+                height: px(92)
+        ),
+        download: (
+                image: 'download.svg',
+                width: px(18),
+                height: px(18)
+        ),
+        arrow-up: (
+                image: 'chevron-up.svg',
+                width: px(24),
+                height: px(24)
+        ),
+        close: (
+                image: 'close_form.png',
+                width: px(24),
+                height: px(24)
+        ),
+);
+
+.icon {
+  display: inline-block;
+  width: px(20);
+  height: px(20);
+  background-color: transparent;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+
+@include icon($icons);
+
+.icon_sm {
+  width: px(34);
+  height: px(34);
+}
+
+.icon_xs {
+  width: px(18);
+  height: px(18);
+}

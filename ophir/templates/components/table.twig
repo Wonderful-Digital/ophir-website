@@ -1,0 +1,214 @@
+{% if 'beige' == theme %}
+<section id="section-table" class="table section-beige">
+    <div class="container px-20 px-lg-150 py-35 d-flex flex-column gap-70">
+        <div class="table_item d-flex flex-wrap gap-10">
+            <h2 class="heading-l w-100">
+                <span>Current Unit Price</span>
+            </h2>
+            <div class="w-100">
+                <div class="table_wrapper overflow-x-auto overflow-y-hidden me-n20 pe-20">
+                    <table class="text-center">
+                        <thead>
+                        <tr class="text-nowrap">
+                            <th class="text-start">Price</th>
+                            <th>Movement +/-</th>
+                            <th>Volume</th>
+                            <th>Daily High</th>
+                            <th>Daily Low</th>
+                            <th>52 Week Range</th>
+                            <th>Market Cap.</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td class="text-start">$2.47</td>
+                            <td class="price-negative">-0.02</td>
+                            <td>49K</td>
+                            <td>$2.49</td>
+                            <td>$2.47</td>
+                            <td>$2.18 / $2.89</td>
+                            <td>$543M</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="table_item d-flex flex-wrap gap-10">
+            <h2 class="heading-l w-100"><span>Net Asset Value—at 23 June 2023</span></h2>
+
+            <div class="w-100">
+                <div class="table_wrapper overflow-x-auto overflow-y-hidden me-n20 pe-20">
+                    <table class="text-nowrap">
+                        <thead>
+                        <tr class="text-start">
+                            <th>NAV per Unit</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr class="table-row-grey">
+                            <td class="text-start">$2.72</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="table_item d-flex flex-wrap gap-10">
+            <h2 class="heading-l w-100"><span>Current Unit Price</span></h2>
+            <div class="w-100">
+                <div class="table_wrapper overflow-x-auto overflow-y-hidden me-n20 pe-20">
+                    <table class="text-center text-nowrap">
+                        <thead>
+                        <tr >
+                            <th width="*" class="text-start"></th>
+                            <th>Since Inception (p.a.)</th>
+                            <th>5 Years (p.a.)</th>
+                            <th>3 Years (p.a.)</th>
+                            <th>1 Year</th>
+                            <th>3 Month</th>
+                            <th>1 Month</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td class="text-start">Fund Return (Net)^^</td>
+                            <td class="price-negative">-0.02</td>
+                            <td>49K</td>
+                            <td>$2.49</td>
+                            <td>$2.47</td>
+                            <td>$2.18 / $2.89</td>
+                            <td>$543M</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start">Benchmark*</td>
+                            <td class="price-negative">-0.02</td>
+                            <td>49K</td>
+                            <td>$2.49</td>
+                            <td>$2.47</td>
+                            <td>$2.18 / $2.89</td>
+                            <td>$543M</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start">ASX:OPH Unit Price Return †</td>
+                            <td class="price-negative">-0.02</td>
+                            <td>49K</td>
+                            <td>$2.49</td>
+                            <td>$2.47</td>
+                            <td>$2.18 / $2.89</td>
+                            <td>$543M</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="summary paragraph-xs js-splitText">
+                † Does not include the return of any distributions since the Fund’s listing in December 2018 *50% S&P/ASX Small Ordinaries Accumulation Index (XSOAI), 50% S&P/ASX Midcap 50 Accumulation Index (XMDAI) ^^Net Return after all Fees for Ophir High Conviction Fund – Class A. The figures in the table above assumes reinvestment of distributions.
+            </div>
+        </div>
+    </div>
+</section>
+{% else %}
+<section id="section-table" class="table section-white">
+    <div class="container px-20 py-40 px-lg-150 py-lg-100 d-flex flex-column gap-70">
+        <div class="table_item d-flex flex-wrap gap-10">
+            <h2 class="heading-xl w-100">
+                <span>{{ fund_details.heading }}</span>
+            </h2>
+            <table class="w-100 bg-primary-grey3 table-col-fixed">
+                {% for row in fund_details.rows %}
+                <tr>
+                    <td>{{ row.title }}</td>
+                    <td>{{ row.text }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+        </div>
+        <div class="table_item d-flex flex-wrap gap-10">
+            <h2 class="heading-l w-100">
+                <span>Distribution/Dividend History</span>
+            </h2>
+
+            <div class="w-100">
+                <div class="table_wrapper overflow-x-auto overflow-y-hidden me-n20 pe-20">
+                    <table class="text-nowrap">
+                        <thead>
+                        <tr>
+                            <th>Distribution Date</th>
+                            <th>Distribution rate – cents per unit</th>
+                            <th>Period</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr class="table-row-grey">
+                            <td>30 June 2014</td>
+                            <td>0.0367</td>
+                            <td>Financial year ending 30 June 2014</td>
+                        </tr>
+                        <tr class="table-row-grey">
+                            <td>30 June 2014</td>
+                            <td>0.0367</td>
+                            <td>Financial year ending 30 June 2014</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="table_item d-flex flex-wrap gap-10 w-100">
+            <h2 class="heading-l w-100"><span>ASX Announcements</span></h2>
+            <div class="w-100 tab-container">
+                <nav>
+                    <div class="nav nav-tabs d-flex gap-20 overflow-x-auto overflow-y-hidden me-n20 pe-20" role="tablist">
+                        {% for tab in tabs %}
+                        <button type="button" class="nav-link pb-8 tab-menu">{{ tab.year }}</button>
+                        {% endfor %}
+                    </div>
+                </nav>
+                <div class="tab-content">
+                    {% for year, tab in tabs %}
+                    <div class="tab-pane">
+                        <div class="tab-content overflow-x-auto overflow-y-hidden me-n20 pe-20 pt-20">
+                            <table class="text-nowrap">
+                                <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Heading</th>
+                                    <th>Page Count</th>
+                                    <th>Download</th>
+                                </tr>
+                                </thead>
+                                <tbody>
+                                <tr class="table-row-grey">
+                                    <td>30 June 2014</td>
+                                    <td>0.0367</td>
+                                    <td>Financial year ending 30 June 2014</td>
+                                    <td>
+                                        <a class="d-flex align-items-center gap-5 text-reset">
+                                            <span class="icon icon-download"></span>
+                                            <span class="text-underline">Download PDF (150k)</span>
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr class="table-row-grey">
+                                    <td>30 June 2014</td>
+                                    <td>0.0367</td>
+                                    <td>Financial year ending 30 June 2014</td>
+                                    <td>
+                                        <a class="d-flex align-items-center gap-5 text-reset">
+                                            <span class="icon icon-download"></span>
+                                            <span class="text-underline">Download PDF (150k)</span>
+                                        </a>
+                                    </td>
+                                </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endif %}

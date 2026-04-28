@@ -1,0 +1,36 @@
+{% set theme = theme | default('dark') %}
+{% set link = card.link | default(false) %}
+{% set image = card.image | default(false) %}
+{% set icon = card.icon | default(false) %}
+
+<div class="card position-relative card_{{ theme }}">
+    <a class="car_link position-absolute top-0 start-0 z-3 w-100 h-100" href="{{ link }}"></a>
+    {% if image %}
+        <div class="card_image h-100 position-absolute top-0 start-0 w-100">
+            <img src="{{ image }}" alt="" class="w-100 h-100 object-fit-cover">
+        </div>
+    {% endif %}
+    <div class="card_content py-40 px-20 p-lg-50 w-100 h-100 d-flex flex-column justify-content-end gap-25">
+        <div class="card_top mb-auto d-flex align-items-center gap-10">
+            <div class="card_icon flex-none icon_sm">
+                {% if icon and 'dark' != theme %}
+                <img src="{{ icon }}" alt="" class="w-100 h-100 object-fit-cover">
+                {% endif %}
+            </div>
+            <h4 class="card_subheading">{{ card.subheading }}</h4>
+        </div>
+        <div class="card_bottom d-flex flex-column gap-25">
+            <h3 class="card_title heading-l js-splitText">{{ card.title }}</h3>
+            <div class="card_summary summary js-splitText">{{ card.summary }}</div>
+
+{#            {% if link %}#}
+{#                <div class="position-relative z-3">#}
+{#                    <a href="{{ link }}" class="button outline">#}
+{#                        <span>Learn more</span>#}
+{#                        <span>Learn more</span>#}
+{#                    </a>#}
+{#                </div>#}
+{#            {% endif %}#}
+        </div>
+    </div>
+</div>

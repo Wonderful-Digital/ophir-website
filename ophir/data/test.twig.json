@@ -1,0 +1,35 @@
+{
+    "title": "Ophir - Detail",
+    "description": "<h1>Index Page </h1> <br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet dictum erat, vitae condimentum metus. Praesent pharetra erat quis eros fringilla, ullamcorper rutrum erat efficitur. Nam eleifend, neque non faucibus ultricies, nibh felis luctus erat, sed molestie arcu ligula id libero. Vestibulum lorem felis, viverra id sodales ut, gravida eget libero. Phasellus semper a ligula at viverra. Duis eu velit eget ex tristique tristique id nec odio. Donec bibendum neque a neque ultrices, nec gravida ligula consequat. In vel metus vitae augue cursus mattis eget quis neque. Sed porttitor sapien at ornare dapibus.",
+    "progress": {
+        "heading": "Investment Process",
+        "summary": "The result of the Ophir investment process are Funds comprised of small and mid-cap companies that we believe can materially grow and compound earnings over time. We seek to do this in a risk-controlled manner through investing in a diverse range of reasonably priced, high quality businesses.",
+        "steps": [
+            {
+                "path": "./assets/lottie/magnific-lottie.json",
+                "title": "Initial stock assessment",
+                "summary": "Understand and value the business, Qualitative screen, Valuation screen"
+            },
+            {
+                "path": "./assets/lottie/building-lottie.json",
+                "title": "Visitation program",
+                "summary": "Comprehensive company visitation program, Industry value chain (suppliers, competitors, customers), Expert consultant contact and visitation"
+            },
+            {
+                "path": "./assets/lottie/chart-lottie.json",
+                "title": "Detailed bottom up analysis",
+                "summary": "Financial modelling, Further qualitative assessment, Valuation – instrinsic value and relative to peers, Detailed analysis of balance sheet, Data loaded in proprietary database"
+            },
+            {
+                "path": "./assets/lottie/scales-lottie.json",
+                "title": "Risk/return assessment",
+                "summary": "Risk to earnings estimates, Risk to stock price target, Analyse liquidity of stock, Stock Thesis Screen, Determine appropriate weight of stock"
+            },
+            {
+                "path": "./assets/lottie/pie-lottie.json",
+                "title": "Portfolio construction",
+                "summary": "Stocks in portfolio represent best risk adjusted return ideas, Risk Analysis (Sector allocation, Geographic allocation, Portfolio liquidity, Market conditions), Continual refinement based on share price movements"
+            }
+        ]
+    }
+}

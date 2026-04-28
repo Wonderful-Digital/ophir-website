@@ -1,0 +1,11 @@
+{% extends "layouts/default.twig" %}
+{% block content %}
+    {% include "components/hero_banner.twig" %}
+    {% include "components/right_images.twig" with {right_images_section_id: "slide_sections_beige"} %}
+    {% include "components/single_image.twig" %}
+    {% include "components/fund_slider.twig" with {right_images: right_images2, right_images_section_id: "slide_sections_grey"} %}
+    {% include "components/video_background.twig" %}
+    {% include "components/content_image_50_50.twig" %}
+    {% include "components/right_images.twig" with {right_images: right_images2, right_images_section_id: "slide_sections_grey"} %}
+    {% include "components/subscribe-footer.twig" %}
+{% endblock %}

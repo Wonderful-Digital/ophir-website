@@ -1,0 +1,52 @@
+<section class="hero-banner section-animation section-side-nav">
+    <img class="hero-banner_bg am-img-scale vh-100" style="object-position: center {{ hero_banner.imgPosition | default('center') }}" src="./assets/images/hero_banner.jpg" alt=""/>
+    {# <div class="position-absolute inset-0 w-100 vh-100 overflow-hidden">
+        <div class="vimeo-wrapper position-relative h-100">
+            <iframe src="https://player.vimeo.com/video/855507048?background=1&autoplay=1&loop=1&byline=0&title=0"
+            frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+        </div>
+    </div> #}
+{#         <video class="position-absolute top-0 start-0 w-100 vh-100 object-fit-cover" defaultMuted playsinline autoplay muted loop poster="./assets/images/hero_banner.jpg">#}
+{#            <source src="./assets/images/demo.mp4" type="video/mp4">#}
+{#        </video>#}
+    <div class="hero-banner_gradient position-relative vh-100 d-flex flex-column justify-content-end">
+        <div class="hero-banner_content container">
+            <h1 class="hero-banner_title heading-xxl js-splitText">{{ hero_banner.title }}</h1>
+            <div class="hero-banner_summary js-splitText">
+                {{ hero_banner.summary }}
+            </div>
+
+            <div class="hero-banner_wrapper-slider am-up">
+                <h6 class="hero-banner_wrapper-slider_title">{{ hero_banner.slider.title }}</h6>
+
+                <div class="hero-banner_slider splide" data-splide='{"gap":"30px", "perMove":"4", "type": "slide", "omitEnd": true, "focus": 0}'>
+                    <div class="splide__arrows mw-100 d-flex align-items-center justify-content-end">
+                        <button class="splide__arrow splide__arrow--prev w-auto h-auto bg-transparent">
+                            <svg width="38" height="14" viewBox="0 0 38 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path id="Icon" d="M1 7H37M37 7L31 1M37 7L31 13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <button class="splide__arrow splide__arrow--next w-auto h-auto bg-transparent">
+                            <svg width="38" height="14" viewBox="0 0 38 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path id="Icon" d="M1 7H37M37 7L31 1M37 7L31 13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="splide__track">
+                        <ul class="splide__list">
+                            {% for slide in hero_banner.slider.slides %}
+                            <li class="splide__slide pe-20">
+                                <div class="hero-banner_slider__date">{{ slide.date }}</div>
+                                <a class="hero-banner_slider__name">
+                                    {{ slide.name }}
+                                </a>
+                            </li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

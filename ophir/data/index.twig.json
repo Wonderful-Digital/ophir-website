@@ -1,0 +1,114 @@
+{
+    "title": "Ophir - Home",
+    "is_home": true,
+    "description": "<h1>Index Page </h1> <br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet dictum erat, vitae condimentum metus. Praesent pharetra erat quis eros fringilla, ullamcorper rutrum erat efficitur. Nam eleifend, neque non faucibus ultricies, nibh felis luctus erat, sed molestie arcu ligula id libero. Vestibulum lorem felis, viverra id sodales ut, gravida eget libero. Phasellus semper a ligula at viverra. Duis eu velit eget ex tristique tristique id nec odio. Donec bibendum neque a neque ultrices, nec gravida ligula consequat. In vel metus vitae augue cursus mattis eget quis neque. Sed porttitor sapien at ornare dapibus.",
+    "header": "dark",
+    "hero_banner": {
+        "title": "Invest alongside us",
+        "summary": "High performing managed investment strategies underpinned by founder-led investments.",
+        "slider": {
+            "title": "Latest insights",
+            "slides": [
+                {
+                    "date": "15 June, 2023",
+                    "name": "May: Share market grudge match—AI hope versus recession fears"
+                },
+                {
+                    "date": "15 June, 2023",
+                    "name": "May: Share market grudge match—AI hope versus recession fears"
+                },
+                {
+                    "date": "15 June, 2023",
+                    "name": "May: Share market grudge match—AI hope versus recession fears"
+                },
+                {
+                    "date": "15 June, 2023",
+                    "name": "May: Share market grudge match—AI hope versus recession fears"
+                },
+                {
+                    "date": "15 June, 2023",
+                    "name": "May: Share market grudge match—AI hope versus recession fears"
+                },
+                {
+                    "date": "15 June, 2023",
+                    "name": "May: Share market grudge match—AI hope versus recession fears"
+                }
+            ]
+        }
+    },
+    "single_image": {
+        "image": "./assets/images/single.png",
+        "blockquote": "“As founders, we invest all our liquid personal wealth in Ophir funds.”",
+        "author": "Andrew Mitchell & Steven Ng",
+        "summary": "Access the knowledge, experience and investment process of a portfolio management team with a track record of delivering superior long term outperformance for over 10 years."
+    },
+    "right_images": {
+        "heading": "We are specialist small and mid-cap equities investment managers.",
+        "summary": "We manage investment capital on behalf of a range of investors; institutional superannuation funds, family offices, private wealth groups and individual investors—all with a commitment to high performing investment strategies.",
+        "link": "#",
+        "theme": "beige",
+        "cards": [
+            {
+                "title": "Investor Aligned",
+                "summary": "Ophir’s investment team are significant investors in all of our Funds.",
+                "image": "./assets/images/card.jpg",
+                "link": "#"
+            },
+            {
+                "title": "Capacity Constrained",
+                "summary": "We cap the size of the Funds so that size does not impact performance.",
+                "image": "./assets/images/card2.jpg",
+                "link": "#"
+            },
+            {
+                "title": "Past Performance",
+                "summary": "Identifying businesses with the ability to meaningfully grow and compound.",
+                "image": "./assets/images/card3.jpg",
+                "link": "#"
+            }
+        ]
+    },
+    "right_images2": {
+        "heading": "We identify small companies with long term potential.",
+        "summary": "Existing business models are being disrupted today faster than ever before. At Ophir, our passion is investing in fast-growing and high-quality emerging businesses that have the potential to be household names.",
+        "theme": "grey",
+        "theme_card": "light",
+        "cards": [
+            {
+                "icon": "./assets/images/icon/trophy.svg",
+                "subheading": "Australian Best",
+                "title": "Investor Aligned",
+                "summary": "Ophir’s investment team are significant investors in all of our Funds.",
+                "link": "#"
+            },
+            {
+                "icon": "./assets/images/icon/trend_up.svg",
+                "title": "Capacity Constrained",
+                "subheading": "ASX Accessible",
+                "summary": "We cap the size of the Funds so that size does not impact performance.",
+                "link": "#"
+            },
+            {
+                "icon": "./assets/images/icon/globe.svg",
+                "title": "Past Performance",
+                "subheading": "Global Reach",
+                "summary": "Identifying businesses with the ability to meaningfully grow and compound.",
+                "link": "#"
+            },
+            {
+                "icon": "./assets/images/icon/globe.svg",
+                "title": "Past Performance",
+                "subheading": "Global Reach",
+                "summary": "Identifying businesses with the ability to meaningfully grow and compound.",
+                "link": "#"
+            }
+        ]
+    },
+    "subscribe_cta": {
+        "theme": "dark",
+        "heading": "Get news, insights and more from our world leading research and investment team.",
+        "button": {
+            "text": "Subscribe to insights"
+        }
+    }
+}

@@ -1,0 +1,39 @@
+<section class="video-background section-animation">
+
+{#    <img class="video-background_bg am-img-scale h-100" style="object-position: center {{ hero_banner.imgPosition | default('center') }}" src="./assets/images/hero_banner.jpg" alt=""/>#}
+    {# <div class="position-absolute inset-0 w-100 h-100 overflow-hidden">
+        <div class="vimeo-wrapper position-relative h-100">
+            <iframe src="https://player.vimeo.com/video/855507048?background=1&autoplay=1&loop=1&byline=0&title=0"
+            frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+            <div class="position-absolute inset-0 w-100 h-100" style="z-index: 1"></div>
+        </div>
+    </div> #}
+         <video class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover" defaultMuted playsinline autoplay muted loop poster="./assets/images/hero_banner.jpg">
+            <source src="./assets/images/demo.mp4" type="video/mp4">
+        </video>
+    <div class="video-background_text position-relative h-100">
+        <div class="video-background_content container h-100 d-md-flex">
+            <div class="d-md-flex align-items-end w-100">
+                <div class="video-background_col flex-1"></div>
+                <div class="video-background_col flex-1">
+                    <h2 class="video-background_heading heading-xl js-splitText">
+                        {{ single_image.blockquote }}
+                    </h2>
+                    <h4 class="video-background_author paragraph-xxl js-splitText">—{{ single_image.author }}</h4>
+                    <div class="video-background_summary summary js-splitText">{{ single_image.summary }}</div>
+                    <div class="am-up">
+                        <a
+                                {#config for video link#}
+                                role="button" data-modal-toggle="modalVideoPlayDefault"
+                                href="https://player.vimeo.com/video/816636701?title=0&byline=0&portrait=0&api=1"
+                                {#config for video link#}
+                                class="button button-secondary outline">
+                            <span>Our Philosophy</span>
+                            <span>Our Philosophy</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

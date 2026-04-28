@@ -1,0 +1,90 @@
+{
+  "title": "Ophir - Article",
+  "header": "dark",
+  "description": "<h1>Index Page </h1> <br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet dictum erat, vitae condimentum metus. Praesent pharetra erat quis eros fringilla, ullamcorper rutrum erat efficitur. Nam eleifend, neque non faucibus ultricies, nibh felis luctus erat, sed molestie arcu ligula id libero. Vestibulum lorem felis, viverra id sodales ut, gravida eget libero. Phasellus semper a ligula at viverra. Duis eu velit eget ex tristique tristique id nec odio. Donec bibendum neque a neque ultrices, nec gravida ligula consequat. In vel metus vitae augue cursus mattis eget quis neque. Sed porttitor sapien at ornare dapibus.","hero_banner": {
+    "title": "The Recession Playbook: what to expect when you’re expecting",
+    "date": "15 June 2023",
+    "time": "Investment Strategy • 4 min read"
+  },
+  "standard_hero": {
+    "theme": "dark",
+    "heading": "Ophir Investment Philosophy",
+    "summary": "We are committed to offering our clients high performing investment strategies, underpinned by a value proposition common across all Ophir Funds."
+  },
+  "fund_details": {
+    "heading": "Fund Details",
+    "rows": [
+      {
+        "title": "ASX Code",
+        "text": "OPH"
+      },
+      {
+        "title": "Benchmark",
+        "text": "The Trust Company (RE Services) Limited"
+      },
+      {
+        "title": "Investment Manager",
+        "text": "Ophir Asset Management Pty Ltd"
+      },
+      {
+        "title": "Portfolio Managers",
+        "text": "Andrew Mitchell & Steven Ng"
+      },
+      {
+        "title": "Inception Date",
+        "text": "4 August 2015"
+      },
+      {
+        "title": "Fees and Charges",
+        "text": "Management Fee: 1.23% per annum of Net Value Performance Fee: 20.5% p.a. of the amount the fund outperforms its benchmark during a performance period, after deduction of other fees and expenses and provided any underperformance from previous periods have been recovered"
+      }
+    ]
+  },
+  "tabs": [
+    {
+      "year": "2023",
+      "tabs": {}
+    },
+    {
+      "year": "2022",
+      "tabs": {}
+    },
+    {
+      "year": "2021",
+      "tabs": {}
+    },
+    {
+      "year": "2020",
+      "tabs": {}
+    }
+  ],
+  "faqs": [
+    {
+      "heading": "Does the Ophir High Conviction Fund pay dividends / distributions?",
+      "description": "As an investment trust, the Ophir High Conviction Fund returns all capital gains, income and franking credits realised by the Fund (less fees) over the 12 months to the end of the Financial Year. This is returned to investors on an untaxed basis."
+    },
+    {
+      "heading": "How can I purchase / sell units in the Ophir High Conviction Fund?",
+      "description": "As an investment trust, the Ophir High Conviction Fund returns all capital gains, income and franking credits realised by the Fund (less fees) over the 12 months to the end of the Financial Year. This is returned to investors on an untaxed basis."
+    },
+    {
+      "heading": "What is the NAV / Share Price of the Ophir High Conviction Fund?",
+      "description": "As an investment trust, the Ophir High Conviction Fund returns all capital gains, income and franking credits realised by the Fund (less fees) over the 12 months to the end of the Financial Year. This is returned to investors on an untaxed basis."
+    },
+    {
+      "heading": "What is the Ophir High Conviction Fund's ASX Code?",
+      "description": "As an investment trust, the Ophir High Conviction Fund returns all capital gains, income and franking credits realised by the Fund (less fees) over the 12 months to the end of the Financial Year. This is returned to investors on an untaxed basis."
+    },
+    {
+      "heading": "Where can I access my holding details?",
+      "description": "As an investment trust, the Ophir High Conviction Fund returns all capital gains, income and franking credits realised by the Fund (less fees) over the 12 months to the end of the Financial Year. This is returned to investors on an untaxed basis."
+    }
+  ],
+  "subscribe_cta": {
+    "theme": "dark",
+    "heading": "Invest alongside us in the<br>Ophir High Conviction Fund",
+    "button": {
+      "text": "Invest with us"
+    }
+  }
+}

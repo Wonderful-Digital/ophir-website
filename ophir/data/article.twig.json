@@ -1,0 +1,15 @@
+{
+  "title": "Ophir - Article",
+  "description": "<h1>Index Page </h1> <br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet dictum erat, vitae condimentum metus. Praesent pharetra erat quis eros fringilla, ullamcorper rutrum erat efficitur. Nam eleifend, neque non faucibus ultricies, nibh felis luctus erat, sed molestie arcu ligula id libero. Vestibulum lorem felis, viverra id sodales ut, gravida eget libero. Phasellus semper a ligula at viverra. Duis eu velit eget ex tristique tristique id nec odio. Donec bibendum neque a neque ultrices, nec gravida ligula consequat. In vel metus vitae augue cursus mattis eget quis neque. Sed porttitor sapien at ornare dapibus.","hero_banner": {
+    "title": "The Recession Playbook: what to expect when you’re expecting",
+    "date": "15 June 2023",
+    "time": "Investment Strategy • 4 min read"
+  },
+  "subscribe_cta": {
+    "theme": "beige",
+    "heading": "Get news, insights and more from our world leading research and investment team.",
+    "button": {
+      "text": "Subscribe to insights"
+    }
+  }
+}

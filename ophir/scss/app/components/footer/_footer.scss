@@ -1,0 +1,52 @@
+.footer {
+  br {
+    margin-top: 0 !important;
+  }
+
+  a:link,
+  a:visited,
+  a:hover,
+  a:active {
+    color: white;
+  }
+
+  a:not(:hover) {
+    text-decoration: none;
+  }
+
+  &_logo {
+    width: px(100);
+  }
+
+  @include media-breakpoint-between (md, lg) {
+    &_inner > div {
+      flex-direction: row !important;
+      //column-gap: 0 !important;
+      flex-wrap: wrap !important;
+    }
+  }
+
+  @include media-breakpoint-up (md) {
+    &_top {
+      position: relative;
+      padding-left: px(280);
+    }
+
+    &_info {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: px(280);
+      padding-right: px(20);
+    }
+
+    &_col:not(li) {
+      flex: none;
+      margin-left: 0;
+      width: auto;
+      max-width: px(340);
+      min-width: px(100);
+      margin-right: auto;
+    }
+  }
+}

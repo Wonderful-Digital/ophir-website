@@ -1,0 +1,152 @@
+.article-content {
+  font-size: px(16);
+  padding: 0 px(20);
+  margin-top: px(20);
+  margin-bottom: px(50);
+
+  &_inner {
+    gap: px(40);
+  }
+
+  &_left {
+    background-color: $color-white;
+    padding: px(10) 0;
+    margin-top: px(25);
+    gap: px(25);
+  }
+
+  &_socials {
+    gap: px(10);
+  }
+
+  &_description {
+    gap: px(10);
+
+    h1, h2, h3, p, blockquote, hr, .vimeo, img, ul, ol {
+      margin-bottom: px(10);
+    }
+
+    h1 {
+      font-size: px(32);
+      line-height: px(40); /* 125% */
+      letter-spacing: -0.01em;
+      padding-top: px(16);
+    }
+
+    h2,
+    blockquote {
+      font-size: px(24);
+      line-height: px(30); /* 125% */
+      letter-spacing: -0.01em;
+      padding-top: px(12);
+    }
+
+    h3 {
+      line-height: normal;
+      letter-spacing: -0.16px;
+      padding-top: px(12);
+    }
+
+    hr {
+      border-color: $color-black-l50;
+      border-width: 0 0 1px 0;
+      margin-block-start: 0;
+      padding-top: px(8);
+      width: 100%;
+    }
+
+    ol, ul {
+      list-style: decimal;
+      padding-top: px(12);
+      padding-inline-start: px(20);
+      margin-inline-start: px(20);
+
+      li + li {
+        margin-top: px(6);
+      }
+    }
+
+    ul {
+      list-style: disc;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: px(12);
+    }
+
+    img, .vimeo {
+      margin-top: px(12);
+    }
+
+    .vimeo {
+      padding: 56.25% 0 0 0;
+    }
+
+    blockquote {
+      font-family: $font-family;
+      margin-top: px(12);
+      padding-left: px(16);
+      border-left: 2px solid $color-primary-black;
+    }
+  }
+
+  @include media-breakpoint-up (lg) {
+    padding: 0 px(150);
+    margin-top: px(80);
+    margin-bottom: px(50);
+
+    &_inner {
+      gap: px(50);
+    }
+
+    &_left {
+      top: px(100);
+      margin-top: 0;
+      padding-top: px(20);
+      width: px(250);
+      flex: none;
+      align-self: flex-start;
+    }
+
+    &_socials {
+      margin-top: px(35);
+    }
+
+    &_description {
+      padding-right: px(150);
+      gap: px(10);
+      flex: 1 1 0%;
+
+      h1 {
+        font-size: px(44);
+        line-height: px(50); /* 113.636% */
+        letter-spacing: -0.01em;
+      }
+
+      h2,
+      blockquote {
+        font-size: px(32);
+        line-height: px(40); /* 125% */
+        letter-spacing: -0.01em;
+      }
+
+      h3 {
+        font-size: px(24);
+        line-height: px(30); /* 125% */
+        letter-spacing: -0.01em;
+      }
+    }
+  }
+}
+
+.position-sticky {
+  z-index: 1;
+  transition: top 600ms 0s ease-out;
+
+  @include media-breakpoint-down (lg) {
+    &:not(.inside-page-header) {
+      position: static !important;
+    }
+  }
+}

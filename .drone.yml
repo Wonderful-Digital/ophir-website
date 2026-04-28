@@ -1,0 +1,53 @@
+---
+kind: pipeline
+type: docker
+name: deployment
+
+steps:
+  - name: code analysis 
+    image: busybox
+    commands:
+      - echo code-analysis
+
+  - name: deployment
+    image: appleboy/drone-ssh
+    settings:
+      host: 46.250.234.222
+      username: root
+      port: 22
+      key:
+        from_secret: ssh_key
+      command_timeout: 10m
+      script:
+        - pwd
+        - cd /www/wwwroot/ophir.jumaworks.dev/ophir-wordpress/wp-content/themes/ophir
+        - pwd
+        - git reset --hard HEAD 
+        - git pull origin develop
+        - cd /www/wwwroot/ophir.jumaworks.dev/ophir-wordpress/wp-content/themes/ophir/ophir
+        - pwd
+        - npm --version
+        - node --version
+        - gulp build
+    when:
+      branch:
+      - develop
+
+  - name: deployment status
+    image: jdamata/drone-teams
+    settings:
+      webhook: 
+        from_secret: team_deployment
+    when:
+      branch:
+      - develop
+      - master
+      - staging
+
+  - name: sync source to staging
+    image: busybox
+    commands:
+      - echo source to staging
+    when:
+      branch:
+      - staging

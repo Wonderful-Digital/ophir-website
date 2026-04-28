@@ -1,0 +1,187 @@
+.subscribe-cta {
+    &_summary {
+        > span {
+            display: inline-block;
+
+            span {
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+        }
+    }
+    &.section-beige .summary {
+        color: inherit;
+    }
+    a[href^="tel:"] {
+        white-space: nowrap;
+    }
+}
+
+//body.is-home {
+//    @media screen and (max-height: 1000px) and (min-width: 769px) {
+//        .subscribe-footer .subscribe-cta_inner {
+//            padding-top: 50px !important;
+//            padding-bottom: 50px !important;
+//        }
+//    }
+//    @media screen and (max-height: 900px) and (min-width: 769px) {
+//        .subscribe-footer .subscribe-cta_inner,
+//        footer .footer_inner {
+//            padding-top: 40px !important;
+//            padding-bottom: 40px !important;
+//        }
+//    }
+//    @media (min-height: 750px) and (max-height: 890px) and (min-width: 769px) and (max-width: 1440px) {
+//        .subscribe-footer .subscribe-cta_inner,
+//        footer .footer_inner {
+//            padding-top: 20px !important;
+//            padding-bottom: 20px !important;
+//        }
+//
+//        .subscribe-footer .subscribe-cta_inner > div {
+//            padding-bottom: 0 !important;
+//        }
+//
+//        .footer_inner > div {
+//            &.mb-30 {
+//                margin-bottom: 20px !important;
+//            }
+//
+//            > div {
+//                padding-top: 10px !important;
+//            }
+//        }
+//
+//        .subscribe-cta_inner {
+//            gap: 15px !important;
+//        }
+//
+//        .subscribe-cta_heading {
+//            font-size: 40px;
+//            line-height: 42px;
+//        }
+//    }
+//}
+
+$white: #fff;
+$gold2-500: #d7ae6a;
+$gold-600:  #d7ae6a;
+$silver-300:#8E9BA8;
+.side-nav {
+    z-index: 9;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-right: 39px;
+    padding-left: 6px;
+    padding-right: 6px;
+    display: flex;
+    position: fixed;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    transition: opacity .3s .4s ease-in-out;
+
+    &[data-index-active="0"] {
+        opacity: 0;
+        transition-delay: .2s;
+        pointer-events: none;
+    }
+
+    .side-nav-item {
+        position: relative;
+        width: 6px;
+        height: 6px;
+        background-color: $silver-300;
+        cursor: pointer;
+        border-radius: 50%;
+        justify-content: center;
+        align-items: center;
+        margin-top: 13px;
+        display: flex;
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            z-index: 3;
+            transform: translate(-50%, -50%);
+            border-radius: 50%;
+            width: 4px;
+            height: 4px;
+            transition: transform .3s, box-shadow .4s, border-color .4s, background-color .4s;
+            transition-delay: .3s;
+        }
+
+        &:hover::before {
+            transition-delay: 0s;
+        }
+
+        &:hover,
+        &.current {
+            &::before {
+                box-shadow: 0 0 0 3px $gold2-500;
+                background-color: $white;
+            }
+        }
+
+        &.current {
+            &::before {
+                box-shadow: 0 0 0 3px $gold2-500;
+                background-color: $gold2-500;
+            }
+        }
+
+        > span {
+            z-index: 2;
+            color: $gold-600;
+            padding: 0 29px 0 0;
+            user-select: none;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+            font-size: 16px;
+            line-height: 25.2px;
+            position: absolute;
+            margin-bottom: 0;
+            margin-right: -29px;
+            display: block;
+            bottom: auto;
+            right: 100%;
+            //will-change: transform;
+            transition: .5s ease-in-out;
+            opacity: 0;
+            //transform: scale(.75);
+            pointer-events: none;
+            white-space: nowrap;
+            transform-origin: right center;
+
+            > span {
+                display: block;
+                height: 37px;
+                padding: 6px 13px;
+                background-color: $white;
+                transition: color .3s ease-in-out;
+            }
+
+            //> span:hover {
+            //  color: $silver-900;
+            //}
+        }
+
+        &:hover > span {
+            transform: translateZ(0);
+            margin-right: -14px;
+            opacity: 1;
+            font-size: 18px;
+            pointer-events: auto;
+        }
+
+        &[section-title=''] > span {
+            display: none;
+        }
+    }
+}

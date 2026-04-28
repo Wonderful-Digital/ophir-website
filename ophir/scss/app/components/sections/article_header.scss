@@ -1,0 +1,50 @@
+.article-header {
+    padding: 0 px(20);
+    font-size: px(16);
+    margin-bottom: px(20);
+
+    &_title {
+        margin: px(20) 0;
+    }
+
+    &_date,
+    &_time,
+    &_author {
+        //overflow: hidden;
+
+        //span {
+        //    display: inline-block;
+        //}
+    }
+
+    &_time {
+        font-family: $font-family-2;
+        color: $color-black-l50;
+        font-size: px(16);
+        font-weight: 400;
+        line-height: px(24); /* 150% */
+        letter-spacing: 0;
+
+        a:not(:hover) {
+            text-decoration: none;
+        }
+    }
+
+    &_author {
+        font-size: px(24);
+        font-weight: 400;
+        line-height: px(32); /* 133.333% */
+        letter-spacing: -0.01em;
+        margin-top: px(45);
+    }
+
+    @include media-breakpoint-up(lg) {
+        padding: 0 px(150);
+
+        margin-bottom: px(80);
+
+        &_author {
+            margin-top: px(70);
+        }
+    }
+}

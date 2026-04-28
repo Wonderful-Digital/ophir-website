@@ -1,0 +1,28 @@
+.standard-hero {
+  &:not(.standard-hero_dark) .summary {
+    color: inherit;
+  }
+
+  &_dark {
+    @extend .section-dark;
+
+    + .fund-stats.section-dark {
+      margin-top: px(-20);
+
+      > div {
+        padding-top: 0 !important;
+      }
+    }
+  }
+
+  &_light,
+  &_white {
+    + .insights-listing {
+      margin-top: px(-100);
+    }
+  }
+
+  &_inner {
+    padding-bottom: px(100) !important;
+  }
+}

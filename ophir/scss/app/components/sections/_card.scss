@@ -1,0 +1,208 @@
+$bg-transition: transform .5s cubic-bezier(0.33, 1, 0.68, 1);
+$bg-scale: 1.05;
+
+.card {
+  background-color: $color-white;
+  height: px(500);
+  width: px(300);
+
+  //&-bg {
+  //  display: none;
+  //}
+
+  &_light {
+    height: px(550);
+
+    .card_image {
+      display: none;
+    }
+
+    .card_title {
+      @extend .heading-l;
+    }
+  }
+
+  &_dark {
+    .card_title {
+      font-size: px(32);
+      font-weight: 400;
+      line-height: px(40); /* 125% */
+      letter-spacing: -0.01em;
+    }
+
+    .card_content,
+    .summary {
+      color: $color-white;
+    }
+
+    .button {
+      border: 1px solid $color-white;
+      background-color: transparent;
+      color: $color-white;
+    }
+
+    .card_content {
+      position: relative;
+      background: linear-gradient(180deg, rgba(24, 28, 32, 0.00) 40%, #181C20 100%);
+      background-blend-mode: multiply;
+      color: $color-white;
+      opacity: 1 !important;
+      backface-visibility: visible !important;
+      transition: .3s ease-in-out;
+      transform: translate3d(0px,0,0);
+      -webkit-transform: translate3d(0px,0,0);
+      -moz-transform: translate3d(0px,0,0);
+      -ms-transform: translate3d(0px,0,0);
+      -o-transform: translate3d(0px,0,0);
+      will-change: inherit;
+    }
+  }
+
+  &_subheading {
+    font-size: px(16);
+    line-height: normal;
+    letter-spacing: -0.01em;
+  }
+
+  &_image {
+    position: relative;
+    overflow: hidden;
+
+    img {
+      transition: .5s cubic-bezier(0.33, 1, 0.68, 1);
+      backface-visibility: hidden;
+      transform:  translate3d(0,0,0) scale(1.0, 1.0);
+    }
+  }
+
+  &_top,
+  &_bottom {
+    cursor: default;
+  }
+
+  @include media-breakpoint-down (lg) {
+    .card_content {
+      transform: translate3d(0px,0,0);
+      -webkit-transform: translate3d(0px,0,0);
+      -moz-transform: translate3d(0px,0,0);
+      -ms-transform: translate3d(0px,0,0);
+      -o-transform: translate3d(0px,0,0);
+      will-change: inherit;
+    }
+  }
+
+  @include media-breakpoint-up (lg) {
+    width: px(500);
+    height: px(774);
+    max-height: px(774);
+
+    &_light {
+      height: px(773);
+      max-height: px(773);
+      width: px(507);
+    }
+
+    a:hover {
+      + .card_image img {
+        transform:  translate3d(0,0,0) scale(1.05, 1.05);
+      }
+    }
+
+    &_subheading {
+      font-size: px(24);
+      line-height: px(30); /* 125% */
+      letter-spacing: -0.01em;
+    }
+  }
+}
+
+.card-fund {
+  width: px(360);
+  padding: px(48) px(32);
+  max-height: px(591);
+
+  .card_content {
+    -webkit-box-pack: justify !important;
+    -ms-flex-pack: justify !important;
+    justify-content: space-between !important;
+  }
+
+  .card_top-tag {
+    font-weight: 500;
+    padding: px(4) px(16);
+    border-radius: px(30);
+    background-color: $color-gold;
+    margin-bottom: px(25);
+  }
+
+  .card_return-title {
+    font-size: px(56);
+    font-weight: 400;
+    line-height: px(56);
+    letter-spacing: -0.01em;
+  }
+
+  .card_return-subtext {
+    margin-top: px(16);
+    margin-bottom: px(32);
+  }
+
+  .card_return,
+  .card_return-subtext {
+    color: $color-black-l20;
+  }
+
+  .card_top-tag,
+  .card_return,
+  .card_return-subtext {
+    font-family: Helvetica Neue, sans-serif;
+  }
+
+  @include media-breakpoint-down (lg) {
+    height: auto;
+    padding: px(40) px(20);
+
+    .card_top {
+      margin-bottom: px(50) !important;
+    }
+  }
+
+  @include media-breakpoint-down (md) {
+    height: 100%;
+    max-height: fit-content;
+  }
+}
+
+.min-win .card-fund {
+  @include media-breakpoint-up (md) {
+    max-height: fit-content !important;
+    height: 100% !important;
+  }
+}
+
+body.is-home {
+  @include media-breakpoint-up(md) {
+    .single-image {
+      display: flex;
+      align-items: center;
+    }
+
+
+    .single-image_left,
+    .card {
+      height: calc(100vh - (#{px(150)} + #{px(100)}));
+      max-height: px(774);
+    }
+
+    .card-fund {
+      height: 100%;
+      max-height: px(591);
+    }
+  }
+}
+
+body:not(.is-home) {
+  .card-bg {
+    display: none
+  }
+}

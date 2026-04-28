@@ -1,0 +1,238 @@
+<header class="header header-no-bg position-fixed top-0 w-100" data-theme="{{ header | default('light') }}">
+    <nav class="container nav d-flex justify-content-between overflow-hidden">
+        <div class="header-left">
+            <div class="d-flex align-items-center h-100">
+                <a href="/" class="d-flex nav-logo">
+                    <img class="nav-logo_image" src='/assets/images/logo_dark.svg' data-theme="dark" alt=''/>
+                    <img class="nav-logo_image" src='/assets/images/logo_light.svg' data-theme="light" alt=''/>
+                </a>
+                <button type="button" class="button-nav" data-button-trigger data-class-active="is-menu-open">
+                    <span class="nav-icon"></span>
+                </button>
+            </div>
+        </div>
+        <div class="d-flex align-items-center header-right">
+            <button type="button" class="d-none d-lg-block button outline" data-button-trigger data-target=".header-invest">
+                <span>Invest with us</span>
+                <span>Invest with us</span>
+            </button>
+            <button type="button" class="button" data-button-trigger data-target=".header-subscribe">
+                <span>Subscribe to insights</span>
+                <span>Subscribe to insights</span>
+            </button>
+        </div>
+    </nav>
+</header>
+
+<aside class="header-menu position-fixed top-0 vh-100 w-100 overflow-hidden">
+    <div class="position-absolute top-0 left-0 d-none d-md-flex w-100 h-100">
+        <div class="bg-primary-black w-50"></div>
+        <div class="bg-gold-25 w-50"></div>
+    </div>
+    <div class="container d-flex align-items-end h-100 position-relative">
+        <div class="position-absolute header-menu_inner overflow-auto" data-lenis-prevent>
+            <div class="header-menu_wrapper d-flex flex-column justify-content-end">
+                <div class="flex-1 d-md-flex align-items-center">
+                    <div class="header-menu_cols w-100 h-100 d-md-flex">
+                        <div class="header-menu_col flex-1">
+                            <ul class="d-flex flex-column nav-list">
+                                <li>
+                                    <div class="slide-up"><a href="/insights-landing"><span>Funds</span></a></div>
+                                    <ul class="d-flex flex-column nav-list">
+                                        <li class="slide-up"><a href="/fund.html"><span>Ophir Opportunities Fund</span></a></li>
+                                        <li class="slide-up"><a href="/detail-page.html"><span>Ophir High Conviction Fund</span></a></li>
+                                        <li class="slide-up"><a href="/detail-page.html"><span>Ophir Global Opportunities Fund</span></a></li>
+                                        <li class="slide-up"><a href="/detail-page.html"><span>Ophir Global Opportunities Fund</span></a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="header-menu_col flex-1">
+                            <ul class="d-flex flex-column nav-list">
+                                <li class="slide-up"><a href="/fund.html"><span>Philosophy</span></a></li>
+                                <li class="slide-up"><a href="#"><span>Careers</span></a></li>
+                                <li class="slide-up"><a href="/insights.html"><span>Team</span></a></li>
+                                <li class="slide-up"><a href="/insights.html"><span>Insights</span></a></li>
+                                <li class="slide-up"><a href="#"><span>Contact us</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="header-menu_footer d-md-flex justify-content-end align-items-center flex-wrap">
+                    <ul class="d-flex nav-list mb-lg-0">
+                        <li class="slide-up"><a href="/privacy-policy">Privacy policy</a></li>
+                        <li class="slide-up"><a href="/disclaimer">Disclaimer</a></li>
+                        <li class="slide-up"><a href="/FSG">FSG</a></li>
+                    </ul>
+                    <div class="copyright slide-up">
+                        <div>© 2023 Ophir Asset Management</div>
+                    </div>
+                </div>
+{#                <div class="header-menu_summary slide-up">#}
+{#                    <div>Disclaimer: While all reasonable care has been taken in the preparation of this information, Ophir Asset Management take no responsibility for any actions taken based on information contained herein or for any errors or omissions. Interested parties should seek independent advice prior to acting on any information presented.</div>#}
+{#                </div>#}
+            </div>
+        </div>
+    </div>
+</aside>
+
+<aside class="flyout-form header-subscribe position-fixed top-0 w-100 vh-100 overflow-hidden">
+    <div class="flyout-form_wrapper h-100">
+        <div class="flyout-form_close d-flex align-items-center w-100">
+            <a href="/" class="d-xl-none d-flex nav-logo">
+                <img class="nav-logo_image" src='/assets/images/logo_light.svg' alt=''/>
+            </a>
+
+            <button type="button" class="button outline ms-auto"
+                    data-button-trigger data-target=".header-subscribe">
+                <span>Close</span>
+                <span>Close</span>
+            </button>
+        </div>
+        <div class="flyout-form_inner h-100 overflow-auto" data-lenis-prevent>
+            <h2 class="flyout-form_title">
+                <span>News, insights and more delivered to your inbox.</span>
+            </h2>
+            <div class="flyout-form_summary">Fill-out the form to join our mailing list.</div>
+
+            <form class="d-block">
+                <div class="form-row">
+                    <label class="form-label"><span>Email</span></label>
+                    <input class="form-input" placeholder="Your email address">
+                </div>
+
+                <div class="form-row">
+                    <label class="form-label">Investor type</label>
+                    <select class="form-input">
+                        <option value="">Dropdown option relevant to you…</option>
+                    </select>
+                </div>
+
+                <div class="form-row mb-8">
+                    <label class="form-label">Are you a wholesale or sophisticated investor?</label>
+                    <div class="d-flex form-group">
+                        <div class="form-radio">
+                            <input type="radio" name="checkbox" value="yes" checked/>
+                            <label class="form-label">Yes</label>
+                        </div>
+                        <div class="form-radio">
+                            <input type="radio" name="checkbox" value="no"/>
+                            <label class="form-label">No</label>
+                        </div>
+                        <div class="form-radio">
+                            <input type="radio" name="checkbox" value="unsure"/>
+                            <label class="form-label">Unsure</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flyout-form_small">A sophisticated investor is someone with net assets of at least A$2.5 million or gross income for each of the last two financial years of at least $250,000.</div>
+
+                <button type="submit" class="button">
+                    <span>Subscribe</span>
+                    <span>Subscribe</span>
+                </button>
+            </form>
+        </div>
+    </div>
+</aside>
+
+<aside class="flyout-form header-invest position-fixed top-0 w-100 vh-100 overflow-hidden">
+    <div class="flyout-form_wrapper h-100">
+        <div class="flyout-form_close d-flex align-items-center w-100">
+            <a href="/" class="d-xl-none d-flex nav-logo">
+                <img class="nav-logo_image" src='/assets/images/logo_light.svg' alt=''/>
+            </a>
+
+            <button type="button" class="button outline ms-auto"
+                    data-button-trigger data-target=".header-invest">
+                <span>Close</span>
+                <span>Close</span>
+            </button>
+        </div>
+        <div class="flyout-form_inner h-100 overflow-auto" data-lenis-prevent>
+            <h2 class="flyout-form_title">Learn more and invest alongside us.
+            </h2>
+            <div class="flyout-form_summary">
+                Contact  <u>GeorgeChirakis (Chief Executive)</u> on <a href="tel:+61 (0) 2 8006 5476">+61 (0) 2 8006 5476</a> or
+                <a href="mailto:george.chirakis@ophiram.com">george.chirakis@ophiram.com</a> for more information.
+                <br>
+                Or simply fill-out the form and we’ll be in touch.
+            </div>
+
+            <form class="d-block">
+                <div class="d-flex row gap-16">
+                    <div class="col form-row">
+                        <label class="form-label">First name</label>
+                        <input class="form-input" placeholder="Your first name">
+                    </div>
+
+                    <div class="col form-row">
+                        <label class="form-label">Last name</label>
+                        <input class="form-input" placeholder="Your last name">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <label class="form-label">Email</label>
+                    <input class="form-input" placeholder="Your email address">
+                </div>
+                <div class="form-row">
+                    <label class="form-label">Phone (optional)</label>
+                    <input class="form-input" placeholder="Your phone number">
+                </div>
+                <div class="form-row">
+                    <label class="form-label">Investor type</label>
+                    <select class="form-input">
+                        <option value="">Dropdown option relevant to you…</option>
+                    </select>
+                </div>
+                <div class="form-row mb-8">
+                    <label class="form-label">Are you a wholesale or sophisticated investor?</label>
+                    <div class="d-flex form-group">
+                        <div class="form-radio">
+                            <input type="radio" name="checkbox" value="yes" checked/>
+                            <label class="form-label">Yes</label>
+                        </div>
+                        <div class="form-radio">
+                            <input type="radio" name="checkbox" value="no"/>
+                            <label class="form-label">No</label>
+                        </div>
+                        <div class="form-radio">
+                            <input type="radio" name="checkbox" value="unsure"/>
+                            <label class="form-label">Unsure</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="flyout-form_small">A sophisticated investor is someone with net assets of at least
+                    A$2.5 million or gross income for each of the last two financial years of at least $250,000.
+                </div>
+                <button type="submit" class="button">
+                    <span>Subscribe</span>
+                    <span>Subscribe</span>
+                </button>
+            </form>
+        </div>
+    </div>
+</aside>
+
+<div class="modal fade" data-modal-name="modalVideoPlayDefault">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header border-0 pb-0">
+                <button type="button" class="btn-close" data-modal-toggle="modalVideoPlayDefault"></button>
+            </div>
+            <div class="modal-body pb-40">
+                <div class="ratio ratio-16x9">
+                    <div class="loading"></div>
+                    <video class="w-100 h-100" controls poster="">
+                        <source src="" type="video/mp4">
+                    </video>
+                    <iframe class="w-100 h-100 overflow-hidden" src=""
+                            allow="autoplay; fullscreen" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+                </div>
+            </div>
+{#            <div class="loading"></div>#}
+        </div>
+    </div>
+</div>

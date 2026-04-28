@@ -1,0 +1,23 @@
+{
+    "key": "ui_options_page_64f443df1d0aa",
+    "title": "Footer Settings",
+    "active": true,
+    "menu_order": 0,
+    "page_title": "Footer Settings",
+    "menu_slug": "footer-settings",
+    "parent_slug": "general-settings",
+    "advanced_configuration": 0,
+    "icon_url": "",
+    "menu_title": "",
+    "position": null,
+    "redirect": false,
+    "description": "",
+    "update_button": "Update",
+    "updated_message": "Options Updated",
+    "capability": "edit_posts",
+    "data_storage": "options",
+    "post_id": "",
+    "autoload": 0,
+    "_parent": 97,
+    "modified": 1693729765
+}

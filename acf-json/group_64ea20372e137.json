@@ -1,0 +1,884 @@
+{
+    "key": "group_64ea20372e137",
+    "title": "Flexible sections",
+    "fields": [
+        {
+            "key": "field_64ea2037ada16",
+            "label": "Flexible sections",
+            "name": "flexible_sections",
+            "aria-label": "",
+            "type": "flexible_content",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layouts": {
+                "layout_64ea20cfcb47c": {
+                    "key": "layout_64ea20cfcb47c",
+                    "name": "home_hero",
+                    "label": "Home Hero",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64ea2516cd28d",
+                            "label": "Hero Home",
+                            "name": "hero_home",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64ea230361eda"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64f0acc89e532": {
+                    "key": "layout_64f0acc89e532",
+                    "name": "text_image_left",
+                    "label": "Text & Image Left",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64f0acdb9e535",
+                            "label": "Text & Image Left",
+                            "name": "text_image_left",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f0ac4c69dfb"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64f0b8e6f1257": {
+                    "key": "layout_64f0b8e6f1257",
+                    "name": "text_images_right",
+                    "label": "Text & Images Right",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64f0b8ecf125a",
+                            "label": "Text & Images Right",
+                            "name": "text_images_right",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f0b82006fc3"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64f21f3bb670c": {
+                    "key": "layout_64f21f3bb670c",
+                    "name": "subscribe",
+                    "label": "Subscribe",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64f21f3eb670f",
+                            "label": "Subscribe",
+                            "name": "subscribe",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f21e2637ede"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_6511a7d1d4fdd": {
+                    "key": "layout_6511a7d1d4fdd",
+                    "name": "subscribe_footer",
+                    "label": "Call to Action",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6511a845d4fe0",
+                            "label": "Call to Action",
+                            "name": "subscribe_footer",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_6511950b2d7b0"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64f49e5af8997": {
+                    "key": "layout_64f49e5af8997",
+                    "name": "download_resources",
+                    "label": "Download & Resources",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64f49e66f899a",
+                            "label": "Download & Resources",
+                            "name": "download_resources",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f49ddeb2b72"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64f5812759d7c": {
+                    "key": "layout_64f5812759d7c",
+                    "name": "logos_quotes_teams",
+                    "label": "Logos\/Quotes\/Teams",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64f5813059d7f",
+                            "label": "Logos\/Quotes\/Teams",
+                            "name": "logos_quotes_teams",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f57fffc0e6a"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64f6056a1120f": {
+                    "key": "layout_64f6056a1120f",
+                    "name": "content_rows",
+                    "label": "Content Rows",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64f6057211212",
+                            "label": "Content Rows",
+                            "name": "content_rows",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f604800018c"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64f60b1dafe7e": {
+                    "key": "layout_64f60b1dafe7e",
+                    "name": "process",
+                    "label": "Process",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64f60b23afe81",
+                            "label": "Process",
+                            "name": "process",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f60ad725ff6"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64f60cba5cbac": {
+                    "key": "layout_64f60cba5cbac",
+                    "name": "list_card",
+                    "label": "List Card",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64f60cc65cbaf",
+                            "label": "List Card",
+                            "name": "list_card",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f2e20355c34"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64f60cff3c52a": {
+                    "key": "layout_64f60cff3c52a",
+                    "name": "category_listing",
+                    "label": "Category Listing",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64f60d063c52d",
+                            "label": "Category Listing",
+                            "name": "category_listing",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f4bb3dcc4dd"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64f60d1cd53fe": {
+                    "key": "layout_64f60d1cd53fe",
+                    "name": "standard_hero",
+                    "label": "Standard Hero",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64f60d29d5401",
+                            "label": "Standard Hero",
+                            "name": "standard_hero",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f222357ff6c"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64f60fe3dd042": {
+                    "key": "layout_64f60fe3dd042",
+                    "name": "two_column_content",
+                    "label": "Two Column Content",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64f60fe6dd045",
+                            "label": "Two Column Content",
+                            "name": "two_column_content",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f32e8f16ce6"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64f9acbdb011b": {
+                    "key": "layout_64f9acbdb011b",
+                    "name": "disclaimer",
+                    "label": "Disclaimer",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64f9acc7b011e",
+                            "label": "Disclaimer",
+                            "name": "disclaimer",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f9ac576e638"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64fa0004f2551": {
+                    "key": "layout_64fa0004f2551",
+                    "name": "visualize_chart",
+                    "label": "Visualize Chart",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64fa000af2554",
+                            "label": "Visualize Chart",
+                            "name": "visualize_chart",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f9ff9b26254"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64fa0edd3b11d": {
+                    "key": "layout_64fa0edd3b11d",
+                    "name": "faqs",
+                    "label": "FAQs",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64fa0eec3b120",
+                            "label": "FAQs",
+                            "name": "faqs",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f9b210d6049"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64fa0f2ebbfdb": {
+                    "key": "layout_64fa0f2ebbfdb",
+                    "name": "inside_page_header",
+                    "label": "Inside Page Header",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64fa0f43bbfde",
+                            "label": "Inside Page Header",
+                            "name": "inside_page_header",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64f9fd865dc18"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64fa12a2ddf7b": {
+                    "key": "layout_64fa12a2ddf7b",
+                    "name": "video",
+                    "label": "Video",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64fa12adddf7e",
+                            "label": "Video",
+                            "name": "video",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64fa1166d39cc"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64fc2f0cfc6ac": {
+                    "key": "layout_64fc2f0cfc6ac",
+                    "name": "overview",
+                    "label": "Overview",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64fc2f1ffc6af",
+                            "label": "Overview",
+                            "name": "overview",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64fc2e380175d"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64fb491264151": {
+                    "key": "layout_64fb491264151",
+                    "name": "tables",
+                    "label": "Tables",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64fb491864154",
+                            "label": "Tables",
+                            "name": "tables",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64fb489440e21"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_64fdecea296ba": {
+                    "key": "layout_64fdecea296ba",
+                    "name": "fund_stats",
+                    "label": "Fund Stats",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_64fded08296bd",
+                            "label": "Fund Stats",
+                            "name": "fund_stats",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_64fd7cf646b20"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_66193ee390066": {
+                    "key": "layout_66193ee390066",
+                    "name": "fund_slider",
+                    "label": "Fund Slider",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_66193ee690069",
+                            "label": "Fund Slider",
+                            "name": "fund_slider",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_661744ff7bd64"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_661941e74b249": {
+                    "key": "layout_661941e74b249",
+                    "name": "content_image_50_50",
+                    "label": "Content Image 50\/50",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_661941ee4b24c",
+                            "label": "Content Image 50\/50",
+                            "name": "content_image_50_50",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_661653025ab57"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_661946d2be489": {
+                    "key": "layout_661946d2be489",
+                    "name": "video_background",
+                    "label": "Video Background",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_661946ddbe48c",
+                            "label": "Video Background",
+                            "name": "video_background",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_661650c59059c"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_6667b45aa7ec0": {
+                    "key": "layout_6667b45aa7ec0",
+                    "name": "list_fund",
+                    "label": "List Fund",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6667b463a7ec3",
+                            "label": "List Fund",
+                            "name": "list_fund",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_6667b1445ea66"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_6702c418ca43a": {
+                    "key": "layout_6702c418ca43a",
+                    "name": "asx_announcements",
+                    "label": "ASX ANNOUNCEMENTS",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6702c423ca43d",
+                            "label": "ASX ANNOUNCEMENTS",
+                            "name": "asx_announcements",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_6702c2b44bb44"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                }
+            },
+            "min": "",
+            "max": "",
+            "button_label": "Add Row"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates\/template-flexible.php"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates\/template-flexible-without-footer.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1728234926
+}

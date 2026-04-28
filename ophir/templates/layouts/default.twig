@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+    <head>
+    {% include "../includes/head.twig" %}
+    </head>
+    <body data-theme="{{ header | default('light') }}" class="{{ is_home | default(false) ? 'is-home' : '' }}">
+    <!-- HEADER -->
+    {% include "../includes/header.twig" %}
+
+    <div id="container-wraper">
+        <!-- MAIN -->
+        <main>
+        {% block content %}
+
+        {% endblock %}
+        </main>
+
+        <!-- FOOTER -->
+        {% include "../includes/footer.twig" %}
+    </div>
+
+    <!-- SCRIPTS -->
+    {% include "../includes/scripts.twig" %}
+</body>
+</html>

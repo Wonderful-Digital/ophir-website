@@ -1,0 +1,50 @@
+.single-image {
+  &_left {
+    height: px(500);
+
+    > * {
+      object-fit: contain;
+      object-position: top left;
+    }
+  }
+
+  @include media-breakpoint-up (md) {
+    display: flex;
+    align-items: center;
+
+    &_left {
+      height: px(700);
+      margin-bottom: 0 !important;
+
+      > * {
+        object-fit: contain;
+        object-position: center left;
+      }
+    }
+    .d-lg-flex {
+      display: flex;
+      //padding-top: 0 !important;
+      //padding-bottom: 0 !important;
+    }
+    .align-self-end {
+      margin-left: px(25);
+      align-self: center !important;
+    }
+  }
+
+  @include media-breakpoint-up (lg) {
+    &_left {
+      width: px(520);
+      height: px(774);
+      flex: none;
+      max-width: 100%;
+
+      > * {
+        object-fit: cover;
+      }
+    }
+    .d-lg-flex {
+      padding-top: px(150) !important;
+    }
+  }
+}

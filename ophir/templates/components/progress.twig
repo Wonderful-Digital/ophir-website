@@ -1,0 +1,27 @@
+<section class="progress section-beige">
+    <div class="container progress_inner position-relative d-lg-flex py-50 px-20 px-lg-150 pt-lg-150 pb-lg-100">
+        <div class="progress_sticky position-sticky start-0 flex-none align-self-start mb-50 mb-lg-0 pe-lg-50">
+            <h2 class="progress_heading heading-xl mb-25">
+                <span>{{ progress.heading }}</span>
+            </h2>
+            <div class="progress_summary summary js-splitText">
+                {{ progress.summary }}
+            </div>
+        </div>
+        <div class="progress_steps w-100">
+            {% for step in progress.steps %}
+            <div class="progress_step py-40 px-20 p-lg-50 bg-white">
+                <h3 class="progress_subheading heading-s d-flex align-items-center gap-15 mb-25">
+                    <span
+                        class="icon_sm"
+                    >
+                        <img src="{{ step.icon }}" alt="" class="w-100 h-100 object-fit-cover">
+                    </span>
+                    <span>{{ step.title }}</span>
+                </h3>
+                <div class="summary">{{ step.summary }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
