@@ -47,34 +47,35 @@ Deployment will use GitHub Actions + SSH.
 
 ### First-time setup
 
-For a new developer (or future you on a fresh machine). Prerequisites: Node 18+, npm, WP Local, git, and the GreenSock npm token (kept in the team password manager — see "GSAP token" under "Notes on Current State").
+For a new developer (or future you on a fresh machine). Prerequisites: Node 18+, npm, WP Local, git.
 
 1. Clone the repo:
    ```
    git clone git@github.com:Wonderful-Digital/ophir-website.git ~/git/ophir-website
    ```
-2. Set up a WP Local site for this project. The instructions below assume the path `~/Local Sites/ophir-2024/`; adjust if yours differs.
+2. Set up a WP Local site for this project. The instructions below assume the path `~/Local Sites/ophir-2024/`; adjust if yours differs. If your Local site URL isn't `https://ophir-2024.local`, also export `WP_LOCAL_URL` in your shell so the dev-server proxy points at the right host.
 3. From Local, do a **database-only** pull from WP Engine staging or production to seed content. **Do not pull files** — see "Refreshing Local from WP Engine" for why.
 4. Symlink the repo into Local's theme directory (steps under "How the repo connects to WP Local").
-5. Drop the GreenSock token into your local copy of `ophir/.npmrc`, replacing the `YOUR_GSAP_TOKEN_HERE` placeholder. **Do not commit this change** — the placeholder stays in source control so the registry config is shared without leaking the token. (This is the current convention; an env-var refactor that removes the manual edit is in "Next Actions".)
-6. Install dependencies and build:
+5. Install build dependencies and run an initial build:
    ```
    cd ~/git/ophir-website/ophir
-   npm ci
+   npm install
+   cd ..
    npm run build
    ```
-7. Visit your Local site in a browser. If the theme renders, you're set up.
-
-For day-to-day work, keep `npm run watch` running in `ophir/` so SCSS/JS rebuild on save.
+6. Visit your Local site in a browser. If the theme renders, you're set up.
 
 ### Day-to-day workflow
 
-1. Develop in `~/git/ophir-website`. Edits show up in Local immediately via the symlink.
-2. When ACF field groups change, save them in the local WP admin and ACF writes JSON into `acf-json/`. Commit those JSON changes alongside the related code.
-3. Commit on the `staging` branch.
-4. Push to GitHub — Actions deploys to WP Engine staging automatically.
-5. Verify on `https://ophirstg.wpengine.com`.
-6. When staging looks good, merge `staging` → `main` and push — Actions deploys to production.
+1. Start the dev loop:
+   - Run `npm run watch` (anywhere in the repo). It watches SCSS/JS in `ophir/`, rebuilds `ophir/build/` on save, and starts a browser-sync proxy on `https://localhost:3000` that auto-reloads the page when files change.
+   - Open `https://localhost:3000` in your browser (not the `*.local` URL — the proxy is what gets the auto-reload injection). Accept the self-signed cert once.
+2. Edit files in `~/git/ophir-website`. Edits propagate to Local instantly via the symlink, and gulp + browser-sync handle rebuild + reload.
+3. When ACF field groups change, save them in the local WP admin and ACF writes JSON into `acf-json/`. Commit those JSON changes alongside the related code.
+4. Commit on the `staging` branch.
+5. Push to GitHub — Actions deploys to WP Engine staging automatically.
+6. Verify on `https://ophirstg.wpengine.com`.
+7. When staging looks good, merge `staging` → `main` and push — Actions deploys to production.
 
 ### How the repo connects to WP Local
 
@@ -148,10 +149,6 @@ The current theme already includes `acf-json/` exports. That is the best practic
 - The existing GitHub repo `Wonderful-Digital/Ophir-wp` is effectively an old CI test repository and not a usable codebase.
 - The old repo should be cleaned up or archived later to avoid confusion.
 
-### GSAP token
-
-The theme depends on Club GreenSock's paid npm tier (`@gsap/shockingly`), which only resolves through GreenSock's private registry at `npm.greensock.com`. Authentication is via an `_authToken` in `ophir/.npmrc`. The committed file carries a placeholder (`YOUR_GSAP_TOKEN_HERE`) — the real token lives in the team password manager. CI receives it as a GitHub Actions secret (`GSAP_NPM_TOKEN`) and writes it into `.npmrc` at build time; locally, devs overwrite the placeholder in their working copy without committing. Without the token, `npm install` fails on `@gsap/*` packages.
-
 ## Open Questions
 
 - What is the exact WP Engine SSH user/host pattern and theme deploy path? (Likely `ophirstg@ophirstg.ssh.wpengine.net:sites/ophirstg/wp-content/themes/ophir/` for staging, but to confirm in WP Engine User Portal.)
@@ -170,7 +167,6 @@ The theme depends on Club GreenSock's paid npm tier (`@gsap/shockingly`), which 
 2. ~~Track `acf-json/` for field definition sync.~~ Done.
 3. ~~Local dev workflow (symlink + DB-only-pull rule), documented.~~ Done.
 4. Generate SSH keypair for GitHub Actions → WP Engine deploys; upload public key to WP Engine User Portal SSH Gateway.
-5. Add GitHub Actions secrets: `WPE_SSH_PRIVATE_KEY`, `GSAP_NPM_TOKEN`.
+5. Add GitHub Actions secret: `WPE_SSH_PRIVATE_KEY` (no longer need a GSAP token — Webflow made GSAP free in late 2024 and the theme now uses the public `gsap` package).
 6. Add GitHub Actions workflows: `.github/workflows/deploy-staging.yml` (push to `staging`), then `deploy-production.yml` (push to `main`) once staging is verified.
-7. Refactor `ophir/.npmrc` to use env-var interpolation (`_authToken=${NPM_GSAP_TOKEN}`) so neither CI nor local devs have to edit the file. Eliminates the "edit but don't commit" convention in step 5 of "First-time setup".
-8. Once production deploy is verified, archive the old `Wonderful-Digital/Ophir-wp` repo to avoid confusion.
+7. Once production deploy is verified, archive the old `Wonderful-Digital/Ophir-wp` repo to avoid confusion.

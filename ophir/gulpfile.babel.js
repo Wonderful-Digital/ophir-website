@@ -205,17 +205,16 @@ const buildingProd = parallel(copyAssets, buildSass, buildScripts);
  */
 function SyncToBrowser() {
     browserSync({
-        server: {
-            baseDir: paths.build,
-        },
+        proxy: process.env.WP_LOCAL_URL || 'https://ophir-2024.local',
         notify: false,
-        browser: 'chrome',
+        open: false,
+        https: true,
     });
 }
 
 // BrowserSync reload
 export function browserReload(done) {
-    browserSync.reload;
+    browserSync.reload();
     done();
 }
 

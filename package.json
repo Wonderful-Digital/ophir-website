@@ -1,15 +1,10 @@
 {
   "name": "ophir-theme",
   "version": "1.0.0",
-  "main": "index.js",
   "scripts": {
-    "build": "node index.js"
+    "build": "npm run build --prefix ophir",
+    "watch": "npm run watch --prefix ophir"
   },
   "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "child_process": "^1.0.2",
-    "gulp": "^4.0.2",
-    "gulp-chug": "^0.5.1"
-  }
+  "license": "ISC"
 }
