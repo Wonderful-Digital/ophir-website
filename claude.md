@@ -45,18 +45,74 @@ Deployment will use GitHub Actions + SSH.
 
 ## Local Development Workflow
 
-### Starting point
+### First-time setup
 
-- You have a fresh WP Local pull of the production site and database.
-- Use that fresh local copy to develop against the actual current production code and content.
+For a new developer (or future you on a fresh machine). Prerequisites: Node 18+, npm, WP Local, git, and the GreenSock npm token (kept in the team password manager — see "GSAP token" under "Notes on Current State").
 
-### Recommended local workflow
+1. Clone the repo:
+   ```
+   git clone git@github.com:Wonderful-Digital/ophir-website.git ~/git/ophir-website
+   ```
+2. Set up a WP Local site for this project. The instructions below assume the path `~/Local Sites/ophir-2024/`; adjust if yours differs.
+3. From Local, do a **database-only** pull from WP Engine staging or production to seed content. **Do not pull files** — see "Refreshing Local from WP Engine" for why.
+4. Symlink the repo into Local's theme directory (steps under "How the repo connects to WP Local").
+5. Drop the GreenSock token into your local copy of `ophir/.npmrc`, replacing the `YOUR_GSAP_TOKEN_HERE` placeholder. **Do not commit this change** — the placeholder stays in source control so the registry config is shared without leaking the token. (This is the current convention; an env-var refactor that removes the manual edit is in "Next Actions".)
+6. Install dependencies and build:
+   ```
+   cd ~/git/ophir-website/ophir
+   npm ci
+   npm run build
+   ```
+7. Visit your Local site in a browser. If the theme renders, you're set up.
 
-1. Develop in `~/git/ophir-website`.
-2. Keep WP Local copies separate from the repo. The repo should store only source code and ACF definitions.
-3. When making changes to the theme, commit them in `staging`.
-4. Push `staging` to GitHub and verify staging deployment.
-5. Once staging is confirmed, merge to `main` and deploy to production.
+For day-to-day work, keep `npm run watch` running in `ophir/` so SCSS/JS rebuild on save.
+
+### Day-to-day workflow
+
+1. Develop in `~/git/ophir-website`. Edits show up in Local immediately via the symlink.
+2. When ACF field groups change, save them in the local WP admin and ACF writes JSON into `acf-json/`. Commit those JSON changes alongside the related code.
+3. Commit on the `staging` branch.
+4. Push to GitHub — Actions deploys to WP Engine staging automatically.
+5. Verify on `https://ophirstg.wpengine.com`.
+6. When staging looks good, merge `staging` → `main` and push — Actions deploys to production.
+
+### How the repo connects to WP Local
+
+WP Local installs WordPress under `~/Local Sites/<site>/app/public/`. The theme lives at `wp-content/themes/ophir/` inside that tree, but our git repo lives separately at `~/git/ophir-website/`. To bridge the two without copying files, the Local theme directory is a symlink to the repo:
+
+```
+~/Local Sites/ophir-2024/app/public/wp-content/themes/ophir -> ~/git/ophir-website
+```
+
+Edits made in the repo are instantly live in Local, and ACF JSON saves write straight into `acf-json/` in the repo (which is what the field-sync workflow expects).
+
+To set this up on a new machine, or to restore the link if a Local operation removed it:
+
+1. Move any existing theme directory aside so the symlink can take its name:
+   ```
+   mv ~/Local\ Sites/ophir-2024/app/public/wp-content/themes/ophir ~/Local\ Sites/ophir-2024/app/public/wp-content/themes/ophir.bak
+   ```
+2. Create the symlink:
+   ```
+   ln -s ~/git/ophir-website ~/Local\ Sites/ophir-2024/app/public/wp-content/themes/ophir
+   ```
+3. Verify Local renders the site as expected, then delete the `.bak`.
+
+### Refreshing Local from WP Engine
+
+Local's *Pull from Provider* feature can refresh the local copy from staging or production. The two modes differ in how they interact with the symlink:
+
+- **Database only** — safe. Only the WP database is replaced; `wp-content/` is untouched, the symlink is fine. Use this for content/config refreshes (the common case).
+- **Files** (or "Files + Database") — risky. Local extracts files into `wp-content/`, which can either delete the symlink and replace it with the pulled directory, or write through the symlink into the git repo. Avoid pulling files unless you specifically need things outside the theme (e.g. `uploads/`, plugins).
+
+If you do need to pull files:
+
+1. Replace the symlink with an empty directory before pulling so writes can't reach the repo: `rm <symlink-path> && mkdir <symlink-path>`.
+2. Run the file pull.
+3. Inspect what was pulled into `wp-content/themes/ophir/`. The git repo is the source of truth for theme code, so anything new there is either drift to investigate or noise to discard.
+4. Delete the pulled `ophir/` directory and re-create the symlink (see steps above).
+
+The default rule: **only pull database from Local**, and treat the git repo as the single source of truth for theme code.
 
 ## ACF Field Sync Strategy
 
@@ -92,17 +148,29 @@ The current theme already includes `acf-json/` exports. That is the best practic
 - The existing GitHub repo `Wonderful-Digital/Ophir-wp` is effectively an old CI test repository and not a usable codebase.
 - The old repo should be cleaned up or archived later to avoid confusion.
 
+### GSAP token
+
+The theme depends on Club GreenSock's paid npm tier (`@gsap/shockingly`), which only resolves through GreenSock's private registry at `npm.greensock.com`. Authentication is via an `_authToken` in `ophir/.npmrc`. The committed file carries a placeholder (`YOUR_GSAP_TOKEN_HERE`) — the real token lives in the team password manager. CI receives it as a GitHub Actions secret (`GSAP_NPM_TOKEN`) and writes it into `.npmrc` at build time; locally, devs overwrite the placeholder in their working copy without committing. Without the token, `npm install` fails on `@gsap/*` packages.
+
 ## Open Questions
 
-- What is the exact WP Engine staging deployment path and SSH user?
-- Should the workflow include a pre-deploy build step or should build artifacts be deployed directly?
+- What is the exact WP Engine SSH user/host pattern and theme deploy path? (Likely `ophirstg@ophirstg.ssh.wpengine.net:sites/ophirstg/wp-content/themes/ophir/` for staging, but to confirm in WP Engine User Portal.)
 - How should plugin or environment-specific settings be managed outside the theme?
 - Should the repository eventually include any custom mu-plugins or must-use customizations if they are needed by the site?
 
+## Decisions
+
+- **Build location:** built in GitHub Actions, not on WP Engine and not committed to git. CI runs `npm ci && npm run build` in `ophir/` and rsyncs the resulting tree to WP Engine. `ophir/build/` stays gitignored.
+- **Deploy method:** GitHub Actions + SSH/rsync, not WP Engine Git Push. Reason: CI eliminates the "remember to build before pushing" failure mode, and the rsync exclude list keeps the deploy lean (no `node_modules`, no source SCSS/JS, no twig sandbox).
+- **Local dev model:** WP Local with the repo symlinked into `wp-content/themes/ophir/`. Hard rule: only ever pull *database* from Local, never files — see "Refreshing Local from WP Engine".
+
 ## Next Actions
 
-1. Create a clean `.gitignore` for the theme repo.
-2. Add GitHub Actions workflows for staging and production deploys.
-3. Confirm WP Engine SSH deployment details.
-4. Confirm whether built assets should be generated in Actions or by WP Engine after deploy.
-5. Keep `acf-json/` tracked and use it for field definition sync.
+1. ~~Clean `.gitignore`.~~ Done.
+2. ~~Track `acf-json/` for field definition sync.~~ Done.
+3. ~~Local dev workflow (symlink + DB-only-pull rule), documented.~~ Done.
+4. Generate SSH keypair for GitHub Actions → WP Engine deploys; upload public key to WP Engine User Portal SSH Gateway.
+5. Add GitHub Actions secrets: `WPE_SSH_PRIVATE_KEY`, `GSAP_NPM_TOKEN`.
+6. Add GitHub Actions workflows: `.github/workflows/deploy-staging.yml` (push to `staging`), then `deploy-production.yml` (push to `main`) once staging is verified.
+7. Refactor `ophir/.npmrc` to use env-var interpolation (`_authToken=${NPM_GSAP_TOKEN}`) so neither CI nor local devs have to edit the file. Eliminates the "edit but don't commit" convention in step 5 of "First-time setup".
+8. Once production deploy is verified, archive the old `Wonderful-Digital/Ophir-wp` repo to avoid confusion.
